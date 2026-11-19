@@ -1,0 +1,220 @@
+diff --git a/assets/css/style.css b/assets/css/style.css
+index f767dbf..f850592 100644
+--- a/assets/css/style.css
++++ b/assets/css/style.css
+@@ -796,6 +796,19 @@ main, footer, section { position: relative; z-index: 1; }
+ .achievement .ach-meta { grid-column: 1 / -1; padding-top: 1rem; border-top: 1px dashed var(--line-2); display: flex; align-items: baseline; gap: 0.9rem; }
+ .ach-meta b { font: 800 2.2rem/1 var(--font-display); letter-spacing: -0.04em; color: var(--acc-ink); }
+ .ach-meta small { font: 500 0.72rem/1.4 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-3); }
++/* ───────── Blog preview (home) ───────── */
++.blog-mini-grid { display: grid; gap: 1.25rem; }
++.blog-mini { display: flex; flex-direction: column; gap: 0.7rem; min-width: 0; color: inherit; text-decoration: none; }
++.blog-mini h3 { font-size: clamp(1.2rem, 2.6vw, 1.45rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; overflow-wrap: anywhere; }
++.blog-mini p { font-size: 0.95rem; color: var(--text-2); }
++.blog-mini .blog-mini-tag { font: 500 0.72rem/1.4 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--acc-ink); margin-top: 0.4rem; }
++.blog-mini-go { margin-top: auto; padding-top: 0.6rem; display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600; font-size: 0.92rem; color: var(--acc-ink); }
++.blog-mini-go .ico { transition: transform 0.35s var(--spring); }
++.blog-mini:hover .blog-mini-go .ico { transform: translateX(5px); }
++.blog-more { margin-top: 2rem; display: flex; justify-content: center; }
++@media (min-width: 640px) { .blog-mini-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .blog-mini:last-child { grid-column: 1 / -1; } }
++@media (min-width: 1000px) { .blog-mini-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .blog-mini:last-child { grid-column: auto; } }
++
+ /* ───────── Competitions ───────── */
+ .comp-grid { display: grid; gap: 1.25rem; }
+ .comp { display: flex; flex-direction: column; gap: 1.1rem; min-width: 0; }
+diff --git a/blog.html b/blog.html
+index 727ca77..27d1bcd 100644
+--- a/blog.html
++++ b/blog.html
+@@ -84,28 +84,36 @@
+         <p class="result-count" aria-live="polite">Showing 8 of 8</p>
+       </div>
+       <div class="blog-list">
+-        <article class="card post entry acc-amber" id="badge" data-cats="aws" data-reveal="up">
+-          <div class="post-head"><span class="icon-tile" aria-hidden="true">🏅</span>
+-            <div class="post-meta"><span class="tag">AWS &amp; Community</span><span class="sep">·</span><span>1 min read</span></div></div>
+-          <h2 class="post-title">A badge for building the community.</h2>
+-          <div class="post-body"><p>AWS recognized me with a Leadership &amp; Community Building badge for my work on the AWS Cloud Club core team at GIU.</p><p>I don't think leadership is something a title gives you. It shows up in what the team ships, who it pulls in, and whether people stay. That is the part I care about, and it is the part this badge points at.</p><p>The club is only getting started.</p></div>
+-          <div class="chip-row post-chips"><span class="chip">AWS Cloud Club</span><span class="chip">Leadership</span><span class="chip">GIU</span></div>
++        <article class="card post entry acc-pink" id="speaking" data-cats="stage" data-reveal="up">
++          <div class="post-head"><span class="icon-tile" aria-hidden="true">🎤</span>
++            <div class="post-meta"><span class="tag">Events &amp; Stage</span><span class="sep">·</span><span>1 min read</span></div></div>
++          <h2 class="post-title">On stage for the top students of Egypt.</h2>
++          <div class="post-body"><p>Talking on stage is one of my favourite things to do, especially when the topic is something I lived through: my first year at university, and the lessons that might save someone else a few mistakes.</p><p>I got that chance at the welcome ceremony for the top governorate graduates of the 2025/2026 Thanaweya Amma. The German University in Cairo organised the ceremony and GIU hosted it. I talked about university life, the mistakes I made in my first year, and the people who changed the way I think.</p><p>It was meaningful because learning a lesson yourself is one thing, and handing it to someone who can use it is another. The best part was meeting students who were driven and clearly had a lot of potential.</p></div>
++          <div class="chip-row post-chips"><span class="chip">Public Speaking</span><span class="chip">GIU</span><span class="chip">Mentoring</span></div>
+           
+         </article>
+-        <article class="card post entry acc-cyan" id="careerfair" data-cats="stage" data-reveal="up">
+-          <div class="post-head"><span class="icon-tile" aria-hidden="true">💼</span>
+-            <div class="post-meta"><span class="tag">Events &amp; Stage</span><span class="sep">·</span><span>1 min read</span></div></div>
+-          <h2 class="post-title">Cairo University Career Fair, 30th edition.</h2>
+-          <div class="post-body"><p>Done. The 30th edition of the Cairo University Career Fair is behind me.</p><p>My biggest takeaway is simple: the people who stood out were not always the most qualified in the room. They were the most prepared.</p><p>Now, back to building.</p></div>
+-          <div class="chip-row post-chips"><span class="chip">Career Fair</span><span class="chip">Preparation</span></div>
++        <article class="card post entry acc-blue" id="cloudpractitioner" data-cats="aws" data-reveal="up">
++          <div class="post-head"><span class="icon-tile" aria-hidden="true">☁️</span>
++            <div class="post-meta"><span class="tag">AWS &amp; Community</span><span class="sep">·</span><span>1 min read</span></div></div>
++          <h2 class="post-title">AWS Cloud Practitioner: passed.</h2>
++          <div class="post-body"><p>I passed the AWS Cloud Practitioner exam.</p><p>The badge matters less to me than what I realised while studying. Load balancing, authentication, storage and scaling are now services you switch on. A decade ago each of those would have been a full-time job for someone on a team.</p><p>That is what pulled me toward cloud: I came at it from the backend side, and I can see how much more one engineer can ship.</p></div>
++          <div class="chip-row post-chips"><span class="chip">AWS</span><span class="chip">Cloud Practitioner</span><span class="chip">Cloud Computing</span></div>
++          <div class="post-links"><a class="btn btn-sm" href="https://lnkd.in/dZvp_C5U" target="_blank" rel="noopener"><svg class="ico i-arrow-up-right" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg> View the badge</a></div>
++        </article>
++        <article class="card post entry acc-lime" id="ecpc" data-cats="competitions" data-reveal="up">
++          <div class="post-head"><span class="icon-tile" aria-hidden="true">🎈</span>
++            <div class="post-meta"><span class="tag">Competitions</span><span class="sep">·</span><span>1 min read</span></div></div>
++          <h2 class="post-title">My first ECPC, and not my last.</h2>
++          <div class="post-body"><p>The 2026 season of the Egyptian Collegiate Programming Contest was my first step into competitive programming. I competed as a team with <a class="post-inline-link" href="https://www.linkedin.com/in/mark-fahim0/" target="_blank" rel="noopener">Mark Fahim</a> and <a class="post-inline-link" href="https://www.linkedin.com/in/ahmed7roshdy/" target="_blank" rel="noopener">Ahmed Roshdy</a>.</p><p>The scoreboard says we solved 5 problems, but only 1 survived the judge. The other four ran into time limit exceeded. 😅 Lesson noted: a correct solution that is too slow is still a wrong answer.</p><p>I wouldn't trade the experience, though. The pressure, the discussions between problems, and the balloons that go up after every accepted submission made the whole day incredibly exciting.</p><p>We left motivated, and we'll prepare harder for next year.</p></div>
++          <div class="chip-row post-chips"><span class="chip">ECPC 2026</span><span class="chip">Competitive Programming</span><span class="chip">5 solved</span><span class="chip">1 accepted</span><span class="chip">4 TLE</span></div>
+           
+         </article>
+-        <article class="card post entry acc-violet" id="portfolio" data-cats="projects" data-reveal="up">
+-          <div class="post-head"><span class="icon-tile" aria-hidden="true">🖥️</span>
+-            <div class="post-meta"><span class="tag">Projects</span><span class="sep">·</span><span>1 min read</span></div></div>
+-          <h2 class="post-title">I finally built my portfolio.</h2>
+-          <div class="post-body"><p>I had wanted my own portfolio site for a long time. A couple of weeks of focused work later, the first version was live.</p><p>Building it taught me more than the code. I had to decide what an engineer should show, what to say about it, and what the person reading it actually cares about.</p><p>The first version carried StoreHub (a Django e-commerce backend I was still shipping), linear regression written from scratch with under 1e-13 error against scikit-learn, a Java board game of 20+ classes in full MVC, the Python in 60 Seconds series with my LeetCode progress, and a downloadable resume.</p><p>At the time I was a first-year CS student at GIU Cairo, ranked #3 in my class, looking for a backend or software engineering internship for summer 2026.</p></div>
+-          <div class="chip-row post-chips"><span class="chip">Portfolio</span><span class="chip">StoreHub</span><span class="chip">Linear Regression</span><span class="chip">Java MVC</span></div>
++        <article class="card post entry acc-orange" id="builder" data-cats="aws" data-reveal="up">
++          <div class="post-head"><span class="icon-tile" aria-hidden="true">🛠️</span>
++            <div class="post-meta"><span class="tag">AWS &amp; Community</span><span class="sep">·</span><span>1 min read</span></div></div>
++          <h2 class="post-title">Cloud Club is now a Student Builder Group.</h2>
++          <div class="post-body"><p>Our AWS Cloud Club at GIU has been upgraded into an AWS Student Builder Group.</p><p>I have been on the core team since November 2025, as logistics lead, running the events side: venues, speakers, schedules and student outreach. Watching the club step up to a Builder Group is a good moment for everyone who has put work into it.</p></div>
++          <div class="chip-row post-chips"><span class="chip">AWS</span><span class="chip">Student Builder Group</span><span class="chip">GIU</span></div>
+           
+         </article>
+         <article class="card post entry acc-pink" id="doordash" data-cats="projects" data-reveal="up">
+@@ -116,36 +124,28 @@
+           <div class="chip-row post-chips"><span class="chip">Java</span><span class="chip">JavaFX</span><span class="chip">JUnit</span><span class="chip">OOP</span></div>
+           <div class="post-links"><a class="btn btn-sm" href="https://lnkd.in/e_tEkN6S" target="_blank" rel="noopener"><svg class="ico i-download" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Download &amp; play</a><a class="btn btn-sm" href="https://lnkd.in/dsj-BKj9" target="_blank" rel="noopener"><svg class="ico i-github ico-fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg> View the source</a></div>
+         </article>
+-        <article class="card post entry acc-orange" id="builder" data-cats="aws" data-reveal="up">
+-          <div class="post-head"><span class="icon-tile" aria-hidden="true">🛠️</span>
+-            <div class="post-meta"><span class="tag">AWS &amp; Community</span><span class="sep">·</span><span>1 min read</span></div></div>
+-          <h2 class="post-title">Cloud Club is now a Student Builder Group.</h2>
+-          <div class="post-body"><p>Our AWS Cloud Club at GIU has been upgraded into an AWS Student Builder Group.</p><p>I have been on the core team since November 2025, as logistics lead, running the events side: venues, speakers, schedules and student outreach. Watching the club step up to a Builder Group is a good moment for everyone who has put work into it.</p></div>
+-          <div class="chip-row post-chips"><span class="chip">AWS</span><span class="chip">Student Builder Group</span><span class="chip">GIU</span></div>
++        <article class="card post entry acc-violet" id="portfolio" data-cats="projects" data-reveal="up">
++          <div class="post-head"><span class="icon-tile" aria-hidden="true">🖥️</span>
++            <div class="post-meta"><span class="tag">Projects</span><span class="sep">·</span><span>1 min read</span></div></div>
++          <h2 class="post-title">I finally built my portfolio.</h2>
++          <div class="post-body"><p>I had wanted my own portfolio site for a long time. A couple of weeks of focused work later, the first version was live.</p><p>Building it taught me more than the code. I had to decide what an engineer should show, what to say about it, and what the person reading it actually cares about.</p><p>The first version carried StoreHub (a Django e-commerce backend I was still shipping), linear regression written from scratch with under 1e-13 error against scikit-learn, a Java board game of 20+ classes in full MVC, the Python in 60 Seconds series with my LeetCode progress, and a downloadable resume.</p><p>At the time I was a first-year CS student at GIU Cairo, ranked #3 in my class, looking for a backend or software engineering internship for summer 2026.</p></div>
++          <div class="chip-row post-chips"><span class="chip">Portfolio</span><span class="chip">StoreHub</span><span class="chip">Linear Regression</span><span class="chip">Java MVC</span></div>
+           
+         </article>
+-        <article class="card post entry acc-lime" id="ecpc" data-cats="competitions" data-reveal="up">
+-          <div class="post-head"><span class="icon-tile" aria-hidden="true">🎈</span>
+-            <div class="post-meta"><span class="tag">Competitions</span><span class="sep">·</span><span>1 min read</span></div></div>
+-          <h2 class="post-title">My first ECPC, and not my last.</h2>
+-          <div class="post-body"><p>The 2026 season of the Egyptian Collegiate Programming Contest was my first step into competitive programming. I competed as a team with <a class="post-inline-link" href="https://www.linkedin.com/in/mark-fahim0/" target="_blank" rel="noopener">Mark Fahim</a> and <a class="post-inline-link" href="https://www.linkedin.com/in/ahmed7roshdy/" target="_blank" rel="noopener">Ahmed Roshdy</a>.</p><p>The scoreboard says we solved 5 problems, but only 1 survived the judge. The other four ran into time limit exceeded. 😅 Lesson noted: a correct solution that is too slow is still a wrong answer.</p><p>I wouldn't trade the experience, though. The pressure, the discussions between problems, and the balloons that go up after every accepted submission made the whole day incredibly exciting.</p><p>We left motivated, and we'll prepare harder for next year.</p></div>
+-          <div class="chip-row post-chips"><span class="chip">ECPC 2026</span><span class="chip">Competitive Programming</span><span class="chip">5 solved</span><span class="chip">1 accepted</span><span class="chip">4 TLE</span></div>
++        <article class="card post entry acc-cyan" id="careerfair" data-cats="stage" data-reveal="up">
++          <div class="post-head"><span class="icon-tile" aria-hidden="true">💼</span>
++            <div class="post-meta"><span class="tag">Events &amp; Stage</span><span class="sep">·</span><span>1 min read</span></div></div>
++          <h2 class="post-title">Cairo University Career Fair, 30th edition.</h2>
++          <div class="post-body"><p>Done. The 30th edition of the Cairo University Career Fair is behind me.</p><p>My biggest takeaway is simple: the people who stood out were not always the most qualified in the room. They were the most prepared.</p><p>Now, back to building.</p></div>
++          <div class="chip-row post-chips"><span class="chip">Career Fair</span><span class="chip">Preparation</span></div>
+           
+         </article>
+-        <article class="card post entry acc-blue" id="cloudpractitioner" data-cats="aws" data-reveal="up">
+-          <div class="post-head"><span class="icon-tile" aria-hidden="true">☁️</span>
++        <article class="card post entry acc-amber" id="badge" data-cats="aws" data-reveal="up">
++          <div class="post-head"><span class="icon-tile" aria-hidden="true">🏅</span>
+             <div class="post-meta"><span class="tag">AWS &amp; Community</span><span class="sep">·</span><span>1 min read</span></div></div>
+-          <h2 class="post-title">AWS Cloud Practitioner: passed.</h2>
+-          <div class="post-body"><p>I passed the AWS Cloud Practitioner exam.</p><p>The badge matters less to me than what I realised while studying. Load balancing, authentication, storage and scaling are now services you switch on. A decade ago each of those would have been a full-time job for someone on a team.</p><p>That is what pulled me toward cloud: I came at it from the backend side, and I can see how much more one engineer can ship.</p></div>
+-          <div class="chip-row post-chips"><span class="chip">AWS</span><span class="chip">Cloud Practitioner</span><span class="chip">Cloud Computing</span></div>
+-          <div class="post-links"><a class="btn btn-sm" href="https://lnkd.in/dZvp_C5U" target="_blank" rel="noopener"><svg class="ico i-arrow-up-right" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg> View the badge</a></div>
+-        </article>
+-        <article class="card post entry acc-pink" id="speaking" data-cats="stage" data-reveal="up">
+-          <div class="post-head"><span class="icon-tile" aria-hidden="true">🎤</span>
+-            <div class="post-meta"><span class="tag">Events &amp; Stage</span><span class="sep">·</span><span>1 min read</span></div></div>
+-          <h2 class="post-title">On stage for the top students of Egypt.</h2>
+-          <div class="post-body"><p>Talking on stage is one of my favourite things to do, especially when the topic is something I lived through: my first year at university, and the lessons that might save someone else a few mistakes.</p><p>I got that chance at the welcome ceremony for the top governorate graduates of the 2025/2026 Thanaweya Amma. The German University in Cairo organised the ceremony and GIU hosted it. I talked about university life, the mistakes I made in my first year, and the people who changed the way I think.</p><p>It was meaningful because learning a lesson yourself is one thing, and handing it to someone who can use it is another. The best part was meeting students who were driven and clearly had a lot of potential.</p></div>
+-          <div class="chip-row post-chips"><span class="chip">Public Speaking</span><span class="chip">GIU</span><span class="chip">Mentoring</span></div>
++          <h2 class="post-title">A badge for building the community.</h2>
++          <div class="post-body"><p>AWS recognized me with a Leadership &amp; Community Building badge for my work on the AWS Cloud Club core team at GIU.</p><p>I don't think leadership is something a title gives you. It shows up in what the team ships, who it pulls in, and whether people stay. That is the part I care about, and it is the part this badge points at.</p><p>The club is only getting started.</p></div>
++          <div class="chip-row post-chips"><span class="chip">AWS Cloud Club</span><span class="chip">Leadership</span><span class="chip">GIU</span></div>
+           
+         </article>
+         <p class="empty">Nothing in this category yet.</p>
+diff --git a/index.html b/index.html
+index 92aec5c..3503848 100644
+--- a/index.html
++++ b/index.html
+@@ -68,6 +68,7 @@
+         <li><a href="#experience">Experience</a></li>
+         <li><a href="#projects">Projects</a></li>
+         <li><a href="#competitions">Competitions</a></li>
++        <li><a href="#blog">Blog</a></li>
+         <li><a href="#skills">Skills</a></li>
+         <li><a href="#education">Education</a></li>
+         <li><a href="#writing">Writing</a></li>
+@@ -91,12 +92,13 @@
+       <a href="#experience" style="--i:2"><small>03</small>Experience</a>
+       <a href="#projects" style="--i:3"><small>04</small>Projects</a>
+       <a href="#competitions" style="--i:4"><small>05</small>Competitions</a>
+-      <a href="#skills" style="--i:5"><small>06</small>Skills</a>
+-      <a href="#education" style="--i:6"><small>07</small>Education</a>
+-      <a href="#writing" style="--i:7"><small>08</small>Writing</a>
+-      <a href="#credentials" style="--i:8"><small>09</small>Credentials</a>
+-      <a href="#resume" style="--i:9"><small>10</small>Resume</a>
+-      <a href="#contact" style="--i:10"><small>11</small>Contact</a>
++      <a href="#blog" style="--i:5"><small>06</small>Blog</a>
++      <a href="#skills" style="--i:6"><small>07</small>Skills</a>
++      <a href="#education" style="--i:7"><small>08</small>Education</a>
++      <a href="#writing" style="--i:8"><small>09</small>Writing</a>
++      <a href="#credentials" style="--i:9"><small>10</small>Credentials</a>
++      <a href="#resume" style="--i:10"><small>11</small>Resume</a>
++      <a href="#contact" style="--i:11"><small>12</small>Contact</a>
+   </nav>
+   <div class="mobile-foot">
+     <a class="icon-btn" href="https://github.com/Omar-Shaker-Elbana" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ico i-github ico-fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg></a>
+@@ -389,6 +391,39 @@
+     </div>
+   </section>
+ 
++  <!-- ═════════ BLOG ═════════ -->
++  <section class="section acc-violet" id="blog" aria-labelledby="blog-title">
++    <div class="container">
++      <div class="section-head">
++        <div data-reveal="up"><span class="eyebrow">Blog</span></div>
++        <h2 class="section-title" id="blog-title" data-split>Latest from the blog.</h2>
++        <p class="section-sub" data-reveal="up" style="--i:1">Contests, launches, community work, and talks, with the story behind each. The three most recent entries:</p>
++      </div>
++      <div class="blog-mini-grid">
++        <a class="card blog-mini acc-pink" href="blog.html#speaking" data-reveal="up" style="--i:0">
++          <span class="icon-tile" aria-hidden="true">🎤</span>
++          <p class="blog-mini-tag">Events &amp; Stage</p>
++          <h3>On stage for the top students of Egypt.</h3>
++          <p>I spoke at the welcome ceremony for Egypt's top governorate graduates about my first year at university.</p>
++          <span class="blog-mini-go">Read the story <svg class="ico i-arrow-right" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></span>
++        </a><a class="card blog-mini acc-blue" href="blog.html#cloudpractitioner" data-reveal="up" style="--i:1">
++          <span class="icon-tile" aria-hidden="true">☁️</span>
++          <p class="blog-mini-tag">AWS &amp; Community</p>
++          <h3>AWS Cloud Practitioner: passed.</h3>
++          <p>I passed the AWS Cloud Practitioner exam, and it pulled me further into cloud.</p>
++          <span class="blog-mini-go">Read the story <svg class="ico i-arrow-right" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></span>
++        </a><a class="card blog-mini acc-lime" href="blog.html#ecpc" data-reveal="up" style="--i:2">
++          <span class="icon-tile" aria-hidden="true">🎈</span>
++          <p class="blog-mini-tag">Competitions</p>
++          <h3>My first ECPC, and not my last.</h3>
++          <p>My first ECPC: five solutions written, one accepted, four time limits exceeded, and a lot learned.</p>
++          <span class="blog-mini-go">Read the story <svg class="ico i-arrow-right" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></span>
++        </a>
++      </div>
++      <div class="blog-more" data-reveal="up"><a class="btn" href="blog.html">View all posts <svg class="ico i-arrow-right" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a></div>
++    </div>
++  </section>
++
+   <!-- ═════════ SKILLS ═════════ -->
+   <section class="section acc-violet" id="skills" aria-labelledby="skills-title">
+     <div class="container">
+@@ -483,10 +518,6 @@
+           <div class="series-visual" aria-hidden="true"><span>🧹</span></div>
+         </article>
+       </div>
+-      <a class="card blog-card acc-violet" href="blog.html" data-reveal="up">
+-        <div><strong>Read the blog</strong><span>Contests, launches, AWS community work, and talks, with the story behind each.</span></div>
+-        <span class="go" aria-hidden="true"><svg class="ico i-arrow-right" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></span>
+-      </a>
+     </div>
+   </section>
+ 

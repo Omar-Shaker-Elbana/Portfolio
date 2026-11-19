@@ -1,0 +1,57 @@
+diff --git a/assets/css/style.css b/assets/css/style.css
+index 21038eb..63b6761 100644
+--- a/assets/css/style.css
++++ b/assets/css/style.css
+@@ -1073,3 +1073,21 @@ dialog::backdrop { background: rgb(4 3 12 / 0.78); -webkit-backdrop-filter: blur
+ }
+ .comp-links { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+ .cert-link { margin-top: 1rem; }
++
++/* ───────── Languages & fun fact (below the CVs) ───────── */
++.extras { display: grid; gap: 1.25rem; margin-top: 1.5rem; }
++.extras > .card { min-width: 0; }
++.extras-title { display: flex; align-items: center; gap: 0.9rem; font-size: 1.25rem; font-weight: 700; }
++.extras-title .icon-tile { width: 44px; height: 44px; font-size: 1.25rem; border-radius: 14px; }
++.lang-list { list-style: none; margin: 1.3rem 0 0; padding: 0; display: grid; gap: 0.2rem; }
++.lang-list li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.2rem 1rem; padding: 0.75rem 0; border-bottom: 1px dashed var(--line, rgb(var(--acc-rgb) / 0.2)); }
++.lang-list li:last-child { border-bottom: 0; padding-bottom: 0; }
++.lang-name { font-weight: 600; }
++.lang-level { font: 500 0.7rem/1.3 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-3); }
++.lang-native { color: var(--acc-ink); }
++.funfact { display: flex; align-items: center; gap: 1.2rem; position: relative; overflow: hidden; }
++.funfact::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 5px; background: linear-gradient(180deg, rgb(var(--acc-rgb)), var(--c-pink, #ff4d8d)); }
++.funfact-flag { flex: none; font-size: clamp(2.4rem, 8vw, 3.4rem); line-height: 1; }
++.funfact-tag { font: 500 0.72rem/1.4 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--acc-ink); }
++.funfact-text { margin: 0.4rem 0 1rem; font-size: clamp(1.05rem, 2.6vw, 1.3rem); line-height: 1.5; color: var(--text); }
++@media (min-width: 900px) { .extras { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: stretch; } }
+diff --git a/index.html b/index.html
+index e899ccf..2e19c25 100644
+--- a/index.html
++++ b/index.html
+@@ -652,6 +652,26 @@
+           </div>
+         </div>
+       </div>
++
++      <div class="extras">
++        <div class="card langs acc-cyan" data-reveal="up">
++          <h3 class="extras-title"><span class="icon-tile" aria-hidden="true">🗣️</span>I speak 4 languages</h3>
++          <ul class="lang-list">
++            <li><span class="lang-name">Arabic</span><span class="lang-level lang-native">Native</span></li>
++            <li><span class="lang-name">English</span><span class="lang-level">Professional working proficiency</span></li>
++            <li><span class="lang-name">German</span><span class="lang-level">Limited working proficiency</span></li>
++            <li><span class="lang-name">French</span><span class="lang-level">Limited working proficiency</span></li>
++          </ul>
++        </div>
++        <div class="card funfact acc-blue" data-reveal="up" style="--i:1">
++          <span class="funfact-flag" aria-hidden="true">🏁</span>
++          <div>
++            <p class="funfact-tag">Fun fact</p>
++            <p class="funfact-text">I'm a big Formula 1 fan. My favourite team is <strong>Red Bull Racing</strong>, and I'll be a <strong>Max Verstappen</strong> fan forever.</p>
++            <div class="chip-row"><span class="chip">Formula 1</span><span class="chip">Red Bull Racing</span><span class="chip">Max Verstappen</span></div>
++          </div>
++        </div>
++      </div>
+     </div>
+   </section>
+ 

@@ -1,0 +1,14 @@
+{
+  "name": "Omar Shaker",
+  "short_name": "Omar Shaker",
+  "description": "Portfolio of Omar Shaker: backend engineering, algorithms, data, and cloud.",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#06050f",
+  "theme_color": "#06050f",
+  "icons": [
+    { "src": "images/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "images/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

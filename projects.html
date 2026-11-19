@@ -11,7 +11,7 @@
 <link rel="canonical" href="https://omar-shaker-elbana.github.io/projects.html" />
 <meta property="og:site_name" content="Omar Shaker" />
 <meta property="og:title" content="Projects · Omar Shaker" />
-<meta property="og:description" content="Seven projects, full write-ups — backend architecture, algorithms from first principles, networking, embedded systems, and research." />
+<meta property="og:description" content="Ten projects, full write-ups — backend architecture, databases, satellite data, algorithms from first principles, networking, embedded systems, simulation, and research." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://omar-shaker-elbana.github.io/projects.html" />
 <meta property="og:image" content="https://omar-shaker-elbana.github.io/images/omar.jpg" />
@@ -19,9 +19,13 @@
 <meta property="og:image:height" content="1191" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Projects · Omar Shaker" />
-<meta name="twitter:description" content="Seven projects, full write-ups — backend architecture, algorithms from first principles, networking, embedded systems, and research." />
+<meta name="twitter:description" content="Ten projects, full write-ups — backend architecture, databases, satellite data, algorithms from first principles, networking, embedded systems, simulation, and research." />
 <meta name="twitter:image" content="https://omar-shaker-elbana.github.io/images/omar.jpg" />
-<link rel="icon" href="images/icon.png" type="image/png" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32" />
+<link rel="icon" href="favicon.ico" sizes="48x48" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="manifest" href="site.webmanifest" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -73,9 +77,9 @@
     <div class="container">
       <a class="crumb" href="index.html"><svg class="ico i-arrow-left" aria-hidden="true" focusable="false"><use href="#i-arrow-left"/></svg> Back to home</a>
       <h1 class="page-title" id="page-title"><span class="line"><span>All</span></span><span class="line"><span class="grad-text">Projects.</span></span></h1>
-      <p class="page-lede">Seven builds, full write-ups. Backend architecture, algorithms derived from first principles, a hand-rolled network protocol, embedded systems, game engineering, and applied research — each one built to be understood, not just shipped.</p>
+      <p class="page-lede">Ten builds, full write-ups. Backend architecture, a 66-table database, algorithms derived from first principles, satellite fire data, a hand-rolled network protocol, embedded systems, game and simulation engineering, and applied research — each one built to be understood, not just shipped.</p>
       <div class="page-stats">
-        <div class="page-stat"><b data-count="7">7</b><span>Projects documented</span></div>
+        <div class="page-stat"><b data-count="10">10</b><span>Projects documented</span></div>
         <div class="page-stat"><b data-count="5" data-suffix="+">5+</b><span>Languages &amp; stacks</span></div>
         <div class="page-stat"><b data-count="0">0</b><span>Tutorial clones</span></div>
       </div>
@@ -85,13 +89,13 @@
   <section class="section" style="padding-top:clamp(1rem,3vw,2rem)" aria-label="Project list">
     <div class="container">
       <div class="filter-bar" data-reveal="up">
-        <div class="filters" role="group" aria-label="Filter projects by category"><button class="filter" type="button" data-filter="all" aria-pressed="true">All</button><button class="filter" type="button" data-filter="backend" aria-pressed="false">Backend</button><button class="filter" type="button" data-filter="ml-algo" aria-pressed="false">Algorithms &amp; ML</button><button class="filter" type="button" data-filter="systems" aria-pressed="false">Systems &amp; Hardware</button><button class="filter" type="button" data-filter="java" aria-pressed="false">Java</button><button class="filter" type="button" data-filter="research" aria-pressed="false">Research</button></div>
-        <p class="result-count" aria-live="polite">Showing 7 of 7</p>
+        <div class="filters" role="group" aria-label="Filter projects by category"><button class="filter" type="button" data-filter="all" aria-pressed="true">All</button><button class="filter" type="button" data-filter="backend" aria-pressed="false">Backend</button><button class="filter" type="button" data-filter="ml-algo" aria-pressed="false">Algorithms &amp; ML</button><button class="filter" type="button" data-filter="systems" aria-pressed="false">Systems &amp; Hardware</button><button class="filter" type="button" data-filter="java" aria-pressed="false">Java</button><button class="filter" type="button" data-filter="games" aria-pressed="false">Games &amp; Simulation</button><button class="filter" type="button" data-filter="research" aria-pressed="false">Research</button></div>
+        <p class="result-count" aria-live="polite">Showing 10 of 10</p>
       </div>
       <div class="proj-layout">
         <aside class="rail" aria-label="Project index">
           <p class="rail-title">Index</p>
-          <ol><li class="acc-cyan" data-cats="backend"><a href="#p1"><b>01</b>StoreHub</a></li><li class="acc-pink" data-cats="java"><a href="#p2"><b>02</b>DooR DasH: Scare vs Laugh Touchdown</a></li><li class="acc-amber" data-cats="ml-algo"><a href="#p3"><b>03</b>Linear Regression from Scratch</a></li><li class="acc-violet" data-cats="ml-algo"><a href="#p4"><b>04</b>Dijkstra's Algorithm</a></li><li class="acc-blue" data-cats="systems java"><a href="#p5"><b>05</b>GIU-Net: Protocol &amp; Campus Network</a></li><li class="acc-lime" data-cats="systems"><a href="#p6"><b>06</b>Vault Protection System</a></li><li class="acc-orange" data-cats="research"><a href="#p7"><b>07</b>Video Games &amp; Mental Well-Being</a></li></ol>
+          <ol><li class="acc-cyan" data-cats="backend"><a href="#p1"><b>01</b>StoreHub</a></li><li class="acc-orange" data-cats="ml-algo backend"><a href="#p10"><b>02</b>PyroScope: MODIS–VIIRS Fire Harmonization</a></li><li class="acc-pink" data-cats="java games"><a href="#p2"><b>03</b>DooR DasH: Scare vs Laugh Touchdown</a></li><li class="acc-cyan" data-cats="backend"><a href="#p8"><b>04</b>GIU-Germany-Connect: Partnership &amp; Mobility Database</a></li><li class="acc-amber" data-cats="ml-algo"><a href="#p3"><b>05</b>Linear Regression from Scratch</a></li><li class="acc-pink" data-cats="systems games"><a href="#p9"><b>06</b>Total Station Simulator</a></li><li class="acc-blue" data-cats="systems java"><a href="#p5"><b>07</b>GIU-Net: Protocol &amp; Campus Network</a></li><li class="acc-violet" data-cats="ml-algo"><a href="#p4"><b>08</b>Dijkstra's Algorithm</a></li><li class="acc-lime" data-cats="systems"><a href="#p6"><b>09</b>Vault Protection System</a></li><li class="acc-orange" data-cats="research"><a href="#p7"><b>10</b>Video Games &amp; Mental Well-Being</a></li></ol>
         </aside>
         <div class="proj-stack">
         <article class="card proj acc-cyan" id="p1" data-cats="backend" data-reveal="up">
@@ -99,17 +103,30 @@
             <div class="proj-id"><span class="icon-tile" aria-hidden="true">🛒</span><div><p class="proj-num">PROJECT 01</p><h2 class="proj-h">StoreHub</h2></div></div>
             <span class="status"><span class="dot"></span>In Progress</span>
           </div>
-          <p class="proj-desc">A full-stack e-commerce platform built from scratch across 7 Django apps — not a tutorial clone. Covers the complete user-merchant flow with a normalized relational schema, RESTful backend logic, session-based authentication, and role-based access control.</p>
+          <p class="proj-desc">A full-stack e-commerce platform built from scratch across 12 Django apps — not a tutorial clone. Covers the complete user-merchant flow with a normalized relational schema, RESTful backend logic, session-based authentication, and role-based access control.</p>
           <div class="proj-body">
-            <div><ul class="proj-points"><li>9 Django apps with clean domain separation</li><li>30+ views · 12+ normalized database models</li><li>Role-based access — admin, merchant, customer</li><li>RESTful APIs — products, orders, inventory, auth</li><li>Session management &amp; authentication flow</li></ul><div class="chip-row"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">DRF</span><span class="chip">PostgreSQL</span><span class="chip">JWT</span><span class="chip">REST API</span><span class="chip">Signals</span></div></div>
-            <div class="metrics"><div class="metric"><div class="metric-val">7</div><div class="metric-label">Django Apps</div></div><div class="metric"><div class="metric-val">30+</div><div class="metric-label">Views</div></div><div class="metric"><div class="metric-val">12+</div><div class="metric-label">DB Models</div></div></div>
+            <div><ul class="proj-points"><li>12 Django apps with clean domain separation</li><li>70+ views · 40+ normalized database models</li><li>Role-based access — admin, merchant, customer</li><li>RESTful APIs — products, orders, inventory, auth</li><li>Session management &amp; authentication flow</li><li>Payments, delivery, warehouse, and fulfillment flows, plus real-time direct chat over WebSockets (Django Channels)</li></ul><div class="chip-row"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">DRF</span><span class="chip">PostgreSQL</span><span class="chip">JWT</span><span class="chip">REST API</span><span class="chip">Signals</span><span class="chip">Channels</span></div></div>
+            <div class="metrics"><div class="metric"><div class="metric-val">12</div><div class="metric-label">Django Apps</div></div><div class="metric"><div class="metric-val">70+</div><div class="metric-label">Views</div></div><div class="metric"><div class="metric-val">40+</div><div class="metric-label">DB Models</div></div></div>
           </div>
           <div class="proj-foot"><div class="links"><a class="btn btn-sm" href="https://github.com/Omar-Shaker-Elbana/Store_Hub" target="_blank" rel="noopener"><svg class="ico i-github ico-fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg> GitHub</a></div><button class="btn btn-sm toggle" type="button" aria-expanded="false" aria-controls="pv-p1"><svg class="ico i-chevron-down" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg><span class="toggle-label">Preview &amp; output</span></button></div>
           <div class="preview" id="pv-p1"><div class="preview-inner"><p class="preview-label">Screenshots &amp; output</p><div class="shots"><button class="shot" type="button" aria-label="Open image: StoreHub screenshot 1"><img data-src="images/SH1.png" alt="StoreHub screenshot 1" decoding="async" /><span class="zoom"><svg class="ico i-expand" aria-hidden="true" focusable="false"><use href="#i-expand"/></svg></span></button></div></div></div>
         </article>
-        <article class="card proj acc-pink" id="p2" data-cats="java" data-reveal="up">
+        <article class="card proj acc-orange" id="p10" data-cats="ml-algo backend" data-reveal="up">
           <div class="proj-top">
-            <div class="proj-id"><span class="icon-tile" aria-hidden="true">🎮</span><div><p class="proj-num">PROJECT 02</p><h2 class="proj-h">DooR DasH: Scare vs Laugh Touchdown</h2></div></div>
+            <div class="proj-id"><span class="icon-tile" aria-hidden="true">🔥</span><div><p class="proj-num">PROJECT 02</p><h2 class="proj-h">PyroScope: MODIS–VIIRS Fire Harmonization</h2></div></div>
+            <span class="status is-done"><span class="dot"></span>Completed</span>
+          </div>
+          <p class="proj-desc">A fire-data pipeline that harmonizes NASA FIRMS MODIS and VIIRS hot spots into one trustworthy record, then forecasts from it. Built for the NASA Space Apps 2026 challenge “Harmonization of MODIS and VIIRS Hot Spots” — and built to say how far its own numbers can be trusted.</p>
+          <div class="proj-body">
+            <div><ul class="proj-points"><li>Footprint-aware matching — pairs MODIS and VIIRS 375 m detections into one unified record</li><li>Calibrated, not assumed — a per-satellite FRP scale with bootstrap CI and a HIGH / MEDIUM / LOW trust grade</li><li>Honest calendar — every day is labelled measured, partial, or not observed, so a day with zero detections is never read as a day without fire</li><li>Anomaly detection against a leave-one-year-out seasonal baseline, with every episode statistically re-tested</li><li>Gradient-boosted Poisson forecast with P10–P90 bands, backtested against persistence and same-season baselines</li><li>Django dashboard — map, region view, and forecast endpoints; out-of-core processing for tens of millions of rows</li></ul><div class="chip-row"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">pandas</span><span class="chip">scikit-learn</span><span class="chip">NASA FIRMS</span><span class="chip">GeoPandas</span></div></div>
+            <div class="metrics"><div class="metric"><div class="metric-val">9K+</div><div class="metric-label">Lines of Python</div></div><div class="metric"><div class="metric-val">−22%</div><div class="metric-label">Forecast MAE vs Persistence</div></div><div class="metric"><div class="metric-val sm">2015–26</div><div class="metric-label">Fire Record Span</div></div></div>
+          </div>
+          <div class="proj-foot"><div class="links"><a class="btn btn-sm" href="https://github.com/Omar-Shaker-Elbana/PyroScope" target="_blank" rel="noopener"><svg class="ico i-github ico-fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg> GitHub</a></div></div>
+          
+        </article>
+        <article class="card proj acc-pink" id="p2" data-cats="java games" data-reveal="up">
+          <div class="proj-top">
+            <div class="proj-id"><span class="icon-tile" aria-hidden="true">🎮</span><div><p class="proj-num">PROJECT 03</p><h2 class="proj-h">DooR DasH: Scare vs Laugh Touchdown</h2></div></div>
             <span class="status is-done"><span class="dot"></span>Completed</span>
           </div>
           <p class="proj-desc">A 2-player, 100-cell strategy board game engineered across 20+ Java classes. Built with a fully event-driven JavaFX GUI, a deep OOP class hierarchy, and a polymorphic monster system where energy mechanics cascade through overridden method chains.</p>
@@ -120,9 +137,22 @@
           <div class="proj-foot"><div class="links"><a class="btn btn-sm" href="https://github.com/Omar-Shaker-Elbana/DooR_DasH" target="_blank" rel="noopener"><svg class="ico i-github ico-fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg> GitHub</a><a class="btn btn-sm" href="https://omar-shaker-elbana.github.io/doordashdownload" target="_blank" rel="noopener"><svg class="ico i-download" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Download</a></div><button class="btn btn-sm toggle" type="button" aria-expanded="false" aria-controls="pv-p2"><svg class="ico i-chevron-down" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg><span class="toggle-label">Preview &amp; output</span></button></div>
           <div class="preview" id="pv-p2"><div class="preview-inner"><p class="preview-label">Screenshots &amp; output</p><div class="shots"><button class="shot" type="button" aria-label="Open image: DooR DasH screenshot 1"><img data-src="images/DD1.png" alt="DooR DasH screenshot 1" decoding="async" /><span class="zoom"><svg class="ico i-expand" aria-hidden="true" focusable="false"><use href="#i-expand"/></svg></span></button><button class="shot" type="button" aria-label="Open image: DooR DasH screenshot 2"><img data-src="images/DD2.png" alt="DooR DasH screenshot 2" decoding="async" /><span class="zoom"><svg class="ico i-expand" aria-hidden="true" focusable="false"><use href="#i-expand"/></svg></span></button></div></div></div>
         </article>
+        <article class="card proj acc-cyan" id="p8" data-cats="backend" data-reveal="up">
+          <div class="proj-top">
+            <div class="proj-id"><span class="icon-tile" aria-hidden="true">🌍</span><div><p class="proj-num">PROJECT 04</p><h2 class="proj-h">GIU-Germany-Connect: Partnership &amp; Mobility Database</h2></div></div>
+            <span class="status is-done"><span class="dot"></span>Completed</span>
+          </div>
+          <p class="proj-desc">A relational database for running international academic partnerships, hand-written in T-SQL — 66 tables and 131 stored procedures and functions that follow a student's mobility from partner agreement to credit transfer. Built for the GIU Databases course, with every user story in the spec implemented and run. No ORM, no scaffolding: every key, constraint, and query written by hand.</p>
+          <div class="proj-body">
+            <div><ul class="proj-points"><li>66-table schema — people, programs, partners, agreements, opportunities, applications</li><li>All 131 user stories implemented — 82 stored procedures and 49 functions across 8 user roles, each run in an execution script</li><li>Person supertype with role tables — students, GIU academics, partner professors, company reps, interviewers</li><li>3 agreement types — mobility, research &amp; general MoU — linked to programs, semesters, and research areas</li><li>Full pipeline — opportunity, application, interview, decision, participation, course equivalency</li><li>Analytics functions — top partners, activity ranking, mobility trends, opportunity fill rates, remaining capacity</li></ul><div class="chip-row"><span class="chip">T-SQL</span><span class="chip">SQL Server</span><span class="chip">Stored Procedures</span><span class="chip">Functions</span><span class="chip">Relational Design</span></div></div>
+            <div class="metrics"><div class="metric"><div class="metric-val">66</div><div class="metric-label">Tables</div></div><div class="metric"><div class="metric-val">131</div><div class="metric-label">Procs &amp; Functions</div></div><div class="metric"><div class="metric-val">97</div><div class="metric-label">Foreign Keys</div></div></div>
+          </div>
+          <div class="proj-foot"><div class="links"><a class="btn btn-sm" href="https://github.com/Omar-Shaker-Elbana/GIU-Germany-Connect" target="_blank" rel="noopener"><svg class="ico i-github ico-fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg> GitHub</a></div></div>
+          
+        </article>
         <article class="card proj acc-amber" id="p3" data-cats="ml-algo" data-reveal="up">
           <div class="proj-top">
-            <div class="proj-id"><span class="icon-tile" aria-hidden="true">📉</span><div><p class="proj-num">PROJECT 03</p><h2 class="proj-h">Linear Regression from Scratch</h2></div></div>
+            <div class="proj-id"><span class="icon-tile" aria-hidden="true">📉</span><div><p class="proj-num">PROJECT 05</p><h2 class="proj-h">Linear Regression from Scratch</h2></div></div>
             <span class="status is-done"><span class="dot"></span>Completed</span>
           </div>
           <p class="proj-desc">Implemented three regression algorithms from mathematical first principles — no ML libraries, just NumPy and matrix calculus. Results achieve machine-precision agreement with scikit-learn at under 1e-13 error. Trained on a Canadian vehicle CO₂ emissions dataset.</p>
@@ -133,22 +163,22 @@
           <div class="proj-foot"><div class="links"><a class="btn btn-sm" href="https://github.com/AhmedMohammedRo/Linear_Algebra_Project" target="_blank" rel="noopener"><svg class="ico i-github ico-fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg> GitHub</a></div><button class="btn btn-sm toggle" type="button" aria-expanded="false" aria-controls="pv-p3"><svg class="ico i-chevron-down" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg><span class="toggle-label">Preview &amp; output</span></button></div>
           <div class="preview" id="pv-p3"><div class="preview-inner"><p class="preview-label">Screenshots &amp; output</p><div class="shots"><button class="shot" type="button" aria-label="Open image: Linear Regression output 1"><img data-src="images/ML1.png" alt="Linear Regression output 1" decoding="async" /><span class="zoom"><svg class="ico i-expand" aria-hidden="true" focusable="false"><use href="#i-expand"/></svg></span></button><button class="shot" type="button" aria-label="Open image: Linear Regression output 2"><img data-src="images/ML2.png" alt="Linear Regression output 2" decoding="async" /><span class="zoom"><svg class="ico i-expand" aria-hidden="true" focusable="false"><use href="#i-expand"/></svg></span></button><button class="shot" type="button" aria-label="Open image: Linear Regression output 3"><img data-src="images/ML3.png" alt="Linear Regression output 3" decoding="async" /><span class="zoom"><svg class="ico i-expand" aria-hidden="true" focusable="false"><use href="#i-expand"/></svg></span></button></div></div></div>
         </article>
-        <article class="card proj acc-violet" id="p4" data-cats="ml-algo" data-reveal="up">
+        <article class="card proj acc-pink" id="p9" data-cats="systems games" data-reveal="up">
           <div class="proj-top">
-            <div class="proj-id"><span class="icon-tile" aria-hidden="true">🔗</span><div><p class="proj-num">PROJECT 04</p><h2 class="proj-h">Dijkstra's Algorithm</h2></div></div>
-            <span class="status is-done"><span class="dot"></span>Completed</span>
+            <div class="proj-id"><span class="icon-tile" aria-hidden="true">🔭</span><div><p class="proj-num">PROJECT 06</p><h2 class="proj-h">Total Station Simulator</h2></div></div>
+            <span class="status"><span class="dot"></span>In Progress</span>
           </div>
-          <p class="proj-desc">A clean, production-ready implementation of Dijkstra's shortest path algorithm built from scratch in Python — no library calls, just a custom Graph class, a min-heap priority queue, and path reconstruction logic. Stress-tested on a 17-node graph with cycles, zero-weight edges, and disconnected components.</p>
+          <p class="proj-desc">A first-person total station simulator built in Unity and C# — set the instrument up the way it is done in the field, then measure with the same errors a real one has. No shortcuts: measurement mode stays locked until centering, leveling, and a full 360° validation sweep all pass.</p>
           <div class="proj-body">
-            <div><ul class="proj-points"><li>Custom Graph class — adjacency list, add/remove vertex &amp; edge, vertex renaming</li><li>O((V + E) log V) via binary heap — handles 0-weight edges and unreachable nodes</li><li>Path reconstruction with full route tracing back to source</li><li>17-node stress-test graph with cycles, traps, chords, disconnected island</li></ul><div class="chip-row"><span class="chip">Python</span><span class="chip">Graph Theory</span><span class="chip">DSA</span><span class="chip">OOP</span></div></div>
-            <div class="metrics"><div class="metric"><div class="metric-val">17</div><div class="metric-label">Test Nodes</div></div><div class="metric"><div class="metric-val sm">O(E log V)</div><div class="metric-label">Complexity</div></div></div>
+            <div><ul class="proj-points"><li>Two modes — Setup and Measurement, gated by a validated setup</li><li>Full setup workflow — tripod legs, rough leveling, foot-screw fine leveling, optical-plummet centering (10 mm tolerance)</li><li>Measurement engine — horizontal angle, zenith angle, and slope distance to Easting, Northing, and Elevation from a backsight</li><li>Realistic error model — EDM ±(2 mm + 2 ppm), collimation and index errors cancelled by two-face observation</li><li>Built-in accuracy self-test — automatic aim, checked against 1 mm and 5″ pass limits</li></ul><div class="chip-row"><span class="chip">Unity</span><span class="chip">C#</span><span class="chip">Simulation</span><span class="chip">Trigonometry</span><span class="chip">Surveying</span></div></div>
+            <div class="metrics"><div class="metric"><div class="metric-val">56</div><div class="metric-label">C# Scripts</div></div><div class="metric"><div class="metric-val">2</div><div class="metric-label">Operating Modes</div></div><div class="metric"><div class="metric-val">1 mm</div><div class="metric-label">Self-Test Limit</div></div></div>
           </div>
-          <div class="proj-foot"><div class="links"><a class="btn btn-sm" href="https://github.com/Omar-Shaker-Elbana/Dijkstra-s_Algorithm" target="_blank" rel="noopener"><svg class="ico i-github ico-fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg> GitHub</a></div><button class="btn btn-sm toggle" type="button" aria-expanded="false" aria-controls="pv-p4"><svg class="ico i-chevron-down" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg><span class="toggle-label">Preview &amp; output</span></button></div>
-          <div class="preview" id="pv-p4"><div class="preview-inner"><p class="preview-label">Screenshots &amp; output</p><div class="shots"><button class="shot" type="button" aria-label="Open image: Dijkstra output 1"><img data-src="images/DI1.png" alt="Dijkstra output 1" decoding="async" /><span class="zoom"><svg class="ico i-expand" aria-hidden="true" focusable="false"><use href="#i-expand"/></svg></span></button></div></div></div>
+          <div class="proj-foot"><div class="links"><a class="btn btn-sm" href="https://github.com/Omar-Shaker-Elbana/Total_Station_Simulator" target="_blank" rel="noopener"><svg class="ico i-github ico-fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg> GitHub</a></div></div>
+          
         </article>
         <article class="card proj acc-blue" id="p5" data-cats="systems java" data-reveal="up">
           <div class="proj-top">
-            <div class="proj-id"><span class="icon-tile" aria-hidden="true">🖧</span><div><p class="proj-num">PROJECT 05</p><h2 class="proj-h">GIU-Net: Protocol &amp; Campus Network</h2></div></div>
+            <div class="proj-id"><span class="icon-tile" aria-hidden="true">🖧</span><div><p class="proj-num">PROJECT 07</p><h2 class="proj-h">GIU-Net: Protocol &amp; Campus Network</h2></div></div>
             <span class="status is-done"><span class="dot"></span>Completed</span>
           </div>
           <p class="proj-desc">A hand-built transport protocol on raw UDP, paired with the campus network engineered to carry it — designed and shipped with a 4-person team for CNET101. No TCP, no shortcuts: every handshake, ACK, and route was derived from scratch and verified live on the wire.</p>
@@ -159,9 +189,22 @@
           <div class="proj-foot"><div class="links"><a class="btn btn-sm" href="https://github.com/mark1234720/GIUNet/tree/main" target="_blank" rel="noopener"><svg class="ico i-github ico-fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg> GitHub</a><a class="btn btn-sm" href="GIUNet_Report.pdf" target="_blank" rel="noopener" data-pdf="GIUNet_Report.pdf" data-pdf-title="GIU-Net Project Report"><svg class="ico i-file" aria-hidden="true" focusable="false"><use href="#i-file"/></svg> View full report (PDF)</a></div></div>
           
         </article>
+        <article class="card proj acc-violet" id="p4" data-cats="ml-algo" data-reveal="up">
+          <div class="proj-top">
+            <div class="proj-id"><span class="icon-tile" aria-hidden="true">🔗</span><div><p class="proj-num">PROJECT 08</p><h2 class="proj-h">Dijkstra's Algorithm</h2></div></div>
+            <span class="status is-done"><span class="dot"></span>Completed</span>
+          </div>
+          <p class="proj-desc">A clean, production-ready implementation of Dijkstra's shortest path algorithm built from scratch in Python — no library calls, just a custom Graph class, a min-heap priority queue, and path reconstruction logic. Stress-tested on a 17-node graph with cycles, zero-weight edges, and disconnected components.</p>
+          <div class="proj-body">
+            <div><ul class="proj-points"><li>Custom Graph class — adjacency list, add/remove vertex &amp; edge, vertex renaming</li><li>O((V + E) log V) via binary heap — handles 0-weight edges and unreachable nodes</li><li>Path reconstruction with full route tracing back to source</li><li>17-node stress-test graph with cycles, traps, chords, disconnected island</li></ul><div class="chip-row"><span class="chip">Python</span><span class="chip">Graph Theory</span><span class="chip">DSA</span><span class="chip">OOP</span></div></div>
+            <div class="metrics"><div class="metric"><div class="metric-val">17</div><div class="metric-label">Test Nodes</div></div><div class="metric"><div class="metric-val sm">O(E log V)</div><div class="metric-label">Complexity</div></div></div>
+          </div>
+          <div class="proj-foot"><div class="links"><a class="btn btn-sm" href="https://github.com/Omar-Shaker-Elbana/Dijkstra-s_Algorithm" target="_blank" rel="noopener"><svg class="ico i-github ico-fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg> GitHub</a></div><button class="btn btn-sm toggle" type="button" aria-expanded="false" aria-controls="pv-p4"><svg class="ico i-chevron-down" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg><span class="toggle-label">Preview &amp; output</span></button></div>
+          <div class="preview" id="pv-p4"><div class="preview-inner"><p class="preview-label">Screenshots &amp; output</p><div class="shots"><button class="shot" type="button" aria-label="Open image: Dijkstra output 1"><img data-src="images/DI1.png" alt="Dijkstra output 1" decoding="async" /><span class="zoom"><svg class="ico i-expand" aria-hidden="true" focusable="false"><use href="#i-expand"/></svg></span></button></div></div></div>
+        </article>
         <article class="card proj acc-lime" id="p6" data-cats="systems" data-reveal="up">
           <div class="proj-top">
-            <div class="proj-id"><span class="icon-tile" aria-hidden="true">🔐</span><div><p class="proj-num">PROJECT 06</p><h2 class="proj-h">Vault Protection System</h2></div></div>
+            <div class="proj-id"><span class="icon-tile" aria-hidden="true">🔐</span><div><p class="proj-num">PROJECT 09</p><h2 class="proj-h">Vault Protection System</h2></div></div>
             <span class="status is-done"><span class="dot"></span>Completed</span>
           </div>
           <p class="proj-desc">A PIN-authenticated vault access system built on Arduino, simulated in Tinkercad and rebuilt on real hardware. Four push buttons set the 4-digit code by press-count, an I2C LCD tracks entry live, and a strict 3-trial lockout drives a buzzer alarm on repeated failed attempts.</p>
@@ -174,7 +217,7 @@
         </article>
         <article class="card proj acc-orange" id="p7" data-cats="research" data-reveal="up">
           <div class="proj-top">
-            <div class="proj-id"><span class="icon-tile" aria-hidden="true">📊</span><div><p class="proj-num">PROJECT 07</p><h2 class="proj-h">Video Games &amp; Mental Well-Being</h2></div></div>
+            <div class="proj-id"><span class="icon-tile" aria-hidden="true">📊</span><div><p class="proj-num">PROJECT 10</p><h2 class="proj-h">Video Games &amp; Mental Well-Being</h2></div></div>
             <span class="status is-done"><span class="dot"></span>Completed</span>
           </div>
           <p class="proj-desc">A research report for SM101 (Critical Thinking &amp; Scientific Method) investigating whether video game usage causes depression indicators. Designed and iterated a questionnaire, collected 67 responses, and analyzed the data against the stated hypothesis.</p>

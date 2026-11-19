@@ -1,0 +1,41 @@
+diff --git a/assets/css/style.css b/assets/css/style.css
+index 1393330..8a3c06a 100644
+--- a/assets/css/style.css
++++ b/assets/css/style.css
+@@ -1070,3 +1070,4 @@ dialog::backdrop { background: rgb(4 3 12 / 0.78); -webkit-backdrop-filter: blur
+   .js [data-reveal], .wi { opacity: 1 !important; transform: none !important; }
+ }
+ .comp-links { display: flex; flex-wrap: wrap; gap: 0.6rem; }
++.cert-link { margin-top: 1rem; }
+diff --git a/index.html b/index.html
+index 1352ada..16c4dc1 100644
+--- a/index.html
++++ b/index.html
+@@ -479,9 +479,10 @@
+             <div class="edu-stat"><b>0.7</b><small>GPA (German Scale) · ~4.0 / A+</small></div>
+             <div class="edu-stat"><b>#3</b><small>Class Rank · 500+ Students</small></div>
+             <div class="edu-stat"><b>Full</b><small>Excellence Scholarship</small></div>
++            <div class="edu-stat"><b>#3 · #5</b><small>Rank in Semester 1 · Semester 2</small></div>
+           </div>
+           <p class="edu-sub">Relevant coursework</p>
+-          <div class="chip-row"><span class="chip">CSEN104 · Programming 1</span><span class="chip">CSIS201 · Programming 2</span><span class="chip">CSMR101 · Computer Organization</span><span class="chip">CNET101 · Computer Networks</span><span class="chip">CSIS102 · Theoretical CS</span><span class="chip">MATH109 · Math 1</span><span class="chip">MATH204 · Math 2</span><span class="chip">CSEN103 · Digital Logic Design</span><span class="chip">SM101 · Scientific Methods</span><span class="chip">AS101 · English for Academic Purposes</span><span class="chip">DE101 · German 1</span><span class="chip">DE202 · German 2</span></div>
++          <div class="chip-row"><span class="chip">CSEN104 · Programming 1</span><span class="chip">CSIS201 · Programming 2</span><span class="chip">CSMR101 · Computer Organization</span><span class="chip">CNET101 · Computer Networks</span><span class="chip">CSIS102 · Theoretical CS</span><span class="chip">MATH109 · Math 1</span><span class="chip">MATH204 · Math 2</span><span class="chip">CSEN103 · Digital Logic Design</span><span class="chip">SM101 · Scientific Methods</span><span class="chip">AS101 · English for Academic Purposes</span><span class="chip">DE101 · German 1</span><span class="chip">DE202 · German 2</span><span class="chip">CPS402 · Communication Presentation Skills (A2)</span><span class="chip">DE303 · German 3</span><span class="chip">INCS101 · Programming III</span><span class="chip">INCS102 · Operating Systems</span><span class="chip">INCS103 · Databases</span><span class="chip">INCS104 · Data Structures &amp; Algorithms</span><span class="chip">MATH304 · Mathematics II</span></div>
+         </article>
+         <article class="card acc-pink" data-reveal="blur" style="--i:1">
+           <div class="edu-top"><span class="icon-tile" aria-hidden="true">📜</span><span class="edu-period">Graduated 2025</span></div>
+@@ -551,6 +552,15 @@
+         </article>
+       </div>
+       <div class="cert-grid">
++        <article class="card cert acc-orange" data-reveal="up" data-tilt style="--i:0">
++          <span class="icon-tile" aria-hidden="true">☁️</span>
++          <div>
++            <h3>AWS Certified Cloud Practitioner</h3>
++            <p class="cert-issuer">Amazon Web Services (AWS) · Passed</p>
++            <p>Passed the AWS Cloud Practitioner exam. It covers core cloud concepts and the managed services (load balancing, authentication, storage, scaling) that now replace work that once took whole teams.</p>
++            <div class="chip-row"><span class="chip chip-accent">Completed</span><span class="chip">AWS</span><span class="chip">Cloud Computing</span></div><div class="cert-link"><a class="btn btn-sm" href="https://lnkd.in/dZvp_C5U" target="_blank" rel="noopener"><svg class="ico i-arrow-up-right" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg> View badge</a></div>
++          </div>
++        </article>
+         <article class="card cert acc-lime" data-reveal="up" data-tilt style="--i:0">
+           <span class="icon-tile" aria-hidden="true">🐍</span>
+           <div>

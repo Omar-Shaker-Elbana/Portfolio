@@ -4,14 +4,14 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Blog · Omar Shaker</title>
-<meta name="description" content="Omar Shaker's blog — notes on backend engineering, Django, and building StoreHub in public." />
+<meta name="description" content="Omar Shaker's blog: contests, launches, AWS community work, and talks, with the story behind each." />
 <meta name="robots" content="index, follow" />
 <meta name="theme-color" content="#06050f" />
 <meta name="color-scheme" content="dark light" />
 <link rel="canonical" href="https://omar-shaker-elbana.github.io/blog.html" />
 <meta property="og:site_name" content="Omar Shaker" />
 <meta property="og:title" content="Blog · Omar Shaker" />
-<meta property="og:description" content="Omar Shaker's blog — notes on backend engineering, Django, and building StoreHub in public." />
+<meta property="og:description" content="Omar Shaker's blog: contests, launches, AWS community work, and talks, with the story behind each." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://omar-shaker-elbana.github.io/blog.html" />
 <meta property="og:image" content="https://omar-shaker-elbana.github.io/images/omar.jpg" />
@@ -19,9 +19,13 @@
 <meta property="og:image:height" content="1191" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Blog · Omar Shaker" />
-<meta name="twitter:description" content="Omar Shaker's blog — notes on backend engineering, Django, and building StoreHub in public." />
+<meta name="twitter:description" content="Omar Shaker's blog: contests, launches, AWS community work, and talks, with the story behind each." />
 <meta name="twitter:image" content="https://omar-shaker-elbana.github.io/images/omar.jpg" />
-<link rel="icon" href="images/icon.png" type="image/png" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32" />
+<link rel="icon" href="favicon.ico" sizes="48x48" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="manifest" href="site.webmanifest" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -72,34 +76,109 @@
     <div class="hero-bg" aria-hidden="true"><div class="hero-grid"></div><span class="orb orb-1"></span><span class="orb orb-3"></span></div>
     <div class="blog-wrap">
       <a class="crumb" href="index.html"><svg class="ico i-arrow-left" aria-hidden="true" focusable="false"><use href="#i-arrow-left"/></svg> Back to home</a>
-      <h1 class="page-title" id="page-title"><span class="line"><span>Notes from</span></span><span class="line"><span class="grad-text">the build.</span></span></h1>
-      <p class="page-lede">Longer-form write-ups on backend engineering, Django, and whatever breaks (and gets fixed) along the way. Companion reading to the LinkedIn series.</p>
+      <h1 class="page-title" id="page-title"><span class="line"><span>Things I've</span></span><span class="line"><span class="grad-text">been doing.</span></span></h1>
+      <p class="page-lede">Contests, launches, community work, and the odd stage. Short write-ups of what I do beyond the lecture hall, and the story behind each one.</p>
     </div>
   </section>
 
   <section class="section" style="padding-top:clamp(1rem,3vw,2rem)" aria-label="Posts">
     <div class="blog-wrap">
       <div class="filter-bar" data-reveal="up">
-        <div class="filters" role="group" aria-label="Filter posts by category">
-          <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
-          <button class="filter" type="button" data-filter="codebase" aria-pressed="false">Reclaiming the Codebase</button>
-          <button class="filter" type="button" data-filter="general" aria-pressed="false">General</button>
-        </div>
-        <p class="result-count" aria-live="polite">Showing 1 of 1</p>
+        <div class="filters" role="group" aria-label="Filter posts by category"><button class="filter" type="button" data-filter="all" aria-pressed="true">All</button><button class="filter" type="button" data-filter="aws" aria-pressed="false">AWS &amp; Community</button><button class="filter" type="button" data-filter="projects" aria-pressed="false">Projects</button><button class="filter" type="button" data-filter="competitions" aria-pressed="false">Competitions</button><button class="filter" type="button" data-filter="career" aria-pressed="false">Career</button><button class="filter" type="button" data-filter="stage" aria-pressed="false">Talks</button></div>
+        <p class="result-count" aria-live="polite">Showing 11 of 11</p>
       </div>
       <div class="blog-list">
-        <article class="card post acc-violet" data-cats="codebase" data-reveal="up">
-          <div class="post-meta"><time>August 6, 2026</time><span class="sep">·</span><span class="tag">Reclaiming the Codebase</span><span class="sep">·</span><span>2 min read</span></div>
-          <h2 class="post-title">Reclaiming the Codebase — Part 0: How I Lost Control of My Own Backend</h2>
-          <div class="post-body" data-collapsible>
-            <p>A few months ago, I left my biggest personal project. When I came back, I realized I no longer understood my own backend.</p><p>Originally, around 90% of the backend code was written by me (very little AI usage). After leaving the project untouched for five months, I came back and realized I had no idea where to continue. Even my Git history couldn't help. TBH the problem wasn't AI. It started much earlier: I had no roadmap, no milestones, and development became completely random.</p><p>So what did I do? I started using AI to resume the development of the project. At first, it looked handy, making views and DB models with only a simple prompt, I told myself: MAN! I was in denial for not using Claude and for writing most of the code myself at first!</p><p>Then a problem became vivid: too many views and DB models were scripted with little review from my side, a mistake I admit and regret too much. I told myself it is time to stop being lazy and review the code at that stage. But every view depended on several functions, models, and utilities. Reviewing a single endpoint meant tracing code across the project. Django, the framework I'd been using for years, suddenly felt intimidating.</p><p>If AI made that mess then AI can understand that mess, right? That was what I told myself. And I was wrong. AI started misunderstanding the code and even edited the code blocks it generated at first. I would be talking to Claude on 2 different chats and the answers would be different. Honestly, I would not blame any AI tool for that, a clear roadmap or set of actions was not there, AI was just improvising.</p><p>Then I lost hope in the whole thing, the project I thought would be the biggest in my portfolio was over, it felt like all the effort was wasted! I tried to fix as much as I could, but procrastination kicked in. For sometime, I did not open VS Code just because the code looked INTIMIDATING. AI did not ruin the project, it just accelerated the consequences of my plan.</p><p>And here comes the role of this series, by sharing updates as I go, I will force myself to improve the code and eventually reclaim the codebase. These posts will be a commitment device, as James Clear said in his book "Atomic Habits" (amazing book btw, recommend you read it).</p><p>So as for today (August 6, 2026), the project stands on commit <a class="post-inline-link" href="https://github.com/Omar-Shaker-Elbana/Store_Hub/commit/87bac7e5a90045af0c0aa3b9a6dd0c67f5cf7664" rel="noopener" target="_blank">#102</a>. <a class="post-inline-link" href="https://github.com/Omar-Shaker-Elbana/Store_Hub" rel="noopener" target="_blank">Full repo</a></p><p>Every couple of days, I'll refactor one piece of the backend, explain what was wrong, what I learned, and how I fixed it. Let's see if I can reclaim this codebase!</p>
-          </div>
-          <button class="btn btn-sm post-more" type="button" hidden><svg class="ico i-chevron-down" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg><span>Read the full post</span></button>
-          <div class="post-links"><a class="btn btn-sm" href="https://www.linkedin.com/feed/update/urn:li:activity:7491101290723258368/" target="_blank" rel="noopener"><svg class="ico i-linkedin ico-fill" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg> Read on LinkedIn</a><a class="btn btn-sm" href="https://medium.com/@omarmohamedshaker/reclaiming-the-codebase-part-0-how-i-lost-control-of-my-own-backend-8e154b401984" target="_blank" rel="noopener"><svg class="ico i-medium ico-fill" aria-hidden="true" focusable="false"><use href="#i-medium"/></svg> Read on Medium</a></div>
+        <article class="card post entry acc-amber" id="spaceapps" data-cats="competitions" data-reveal="up">
+          <div class="post-head"><span class="icon-tile" aria-hidden="true">🛰️</span>
+            <div class="post-meta"><span class="tag">Competitions</span><span class="sep">·</span><span>2 min read</span></div></div>
+          <h2 class="post-title">My first hackathon: 48 hours, one fire-data project.</h2>
+          <div class="post-body"><p><a class="post-inline-link" href="https://www.linkedin.com/company/nasa-space-apps-cairo/" target="_blank" rel="noopener">NASA Space Apps Cairo</a> was the first hackathon I ever joined. I'll be honest: I signed up without much of a plan, on a why-not impulse.</p><p>Our team qualified for virtual participation, and it still felt alive. The Discord kept lighting up with announcements and people asking fast questions about data and guidance. Mentors were around for the whole event, so we found our footing quickly.</p><p>Having 48 hours to build something from scratch was completely new to me: excitement, nerves, ambition, and a lot of on-the-spot comedy. At the start I doubted we could ship a full working project in that time, given how hard our challenge was. Line by line and file by file, the doubt turned into confidence that we had a real shot.</p><p>The last hour was tense. We split up to finish the project, design the presentation, and fill in the submission form. We submitted at 12:49 PM, exactly 11 minutes before the deadline. Relief hit all at once. A project that had felt impossible was done.</p><p><strong>So what did we build?</strong> Our challenge was Harmonization of MODIS and VIIRS Hot Spots. We pull fire data for both satellites from NASA FIRMS's API. The two record fires with different sensors, so we merged their data into one unified model, which gave us a large dataset of fire records from 2015 to 2026. We then used it to predict future fires and compared those predictions with real-time satellite readings. That adds context to live fire monitoring, especially when cloud cover or poor visibility limit what the satellites can see.</p><p>I'll write about the project in more detail in a later post.</p><p>A huge thank you to my team, <a class="post-inline-link" href="https://www.linkedin.com/in/mark-fahim0/" target="_blank" rel="noopener">Mark Fahim</a> and <a class="post-inline-link" href="https://www.linkedin.com/in/verina-antonious-22ba9b438/" target="_blank" rel="noopener">Verina Antonious</a>. We were only three people when the limit was six, and they pushed through anyway. We hoped to take part on site, but that didn't stop us from shipping something we're proud of.</p></div>
+          <div class="chip-row post-chips"><span class="chip">NASA Space Apps</span><span class="chip">Hackathon</span><span class="chip">NASA FIRMS</span><span class="chip">MODIS</span><span class="chip">VIIRS</span><span class="chip">Data Harmonization</span></div>
+          
         </article>
-        <p class="empty">Nothing in this category yet — more posts are on the way.</p>
+        <article class="card post entry acc-pink" id="speaking" data-cats="stage" data-reveal="up">
+          <div class="post-head"><span class="icon-tile" aria-hidden="true">🎤</span>
+            <div class="post-meta"><span class="tag">Talks</span><span class="sep">·</span><span>1 min read</span></div></div>
+          <h2 class="post-title">On stage for the top students of Egypt.</h2>
+          <div class="post-body"><p>Talking on stage is one of my favourite things to do, especially when the topic is something I lived through: my first year at university, and the lessons that might save someone else a few mistakes.</p><p>I got that chance at the welcome ceremony for the top governorate graduates of the 2025/2026 Thanaweya Amma. The German University in Cairo organised the ceremony and GIU hosted it. I talked about university life, the mistakes I made in my first year, and the people who changed the way I think.</p><p>It was meaningful because learning a lesson yourself is one thing, and handing it to someone who can use it is another. The best part was meeting students who were driven and clearly had a lot of potential.</p></div>
+          <div class="chip-row post-chips"><span class="chip">Public Speaking</span><span class="chip">GIU</span><span class="chip">Mentoring</span></div>
+          
+        </article>
+        <article class="card post entry acc-blue" id="cloudpractitioner" data-cats="aws" data-reveal="up">
+          <div class="post-head"><span class="icon-tile" aria-hidden="true">☁️</span>
+            <div class="post-meta"><span class="tag">AWS &amp; Community</span><span class="sep">·</span><span>1 min read</span></div></div>
+          <h2 class="post-title">AWS Cloud Practitioner: passed.</h2>
+          <div class="post-body"><p>I passed the AWS Cloud Practitioner exam.</p><p>The badge matters less to me than what I realised while studying. Load balancing, authentication, storage and scaling are now services you switch on. A decade ago each of those would have been a full-time job for someone on a team.</p><p>That is what pulled me toward cloud: I came at it from the backend side, and I can see how much more one engineer can ship.</p></div>
+          <div class="chip-row post-chips"><span class="chip">AWS</span><span class="chip">Cloud Practitioner</span><span class="chip">Cloud Computing</span></div>
+          <div class="post-links"><a class="btn btn-sm" href="https://lnkd.in/dZvp_C5U" target="_blank" rel="noopener"><svg class="ico i-arrow-up-right" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg> View the badge</a></div>
+        </article>
+        <article class="card post entry acc-lime" id="ecpc" data-cats="competitions" data-reveal="up">
+          <div class="post-head"><span class="icon-tile" aria-hidden="true">🎈</span>
+            <div class="post-meta"><span class="tag">Competitions</span><span class="sep">·</span><span>1 min read</span></div></div>
+          <h2 class="post-title">My first ECPC, and not my last.</h2>
+          <div class="post-body"><p>The 2026 season of the Egyptian Collegiate Programming Contest was my first step into competitive programming. I competed as a team with <a class="post-inline-link" href="https://www.linkedin.com/in/mark-fahim0/" target="_blank" rel="noopener">Mark Fahim</a> and <a class="post-inline-link" href="https://www.linkedin.com/in/ahmed7roshdy/" target="_blank" rel="noopener">Ahmed Roshdy</a>.</p><p>The scoreboard says we solved 5 problems, but only 1 survived the judge. The other four ran into time limit exceeded. 😅 Lesson noted: a correct solution that is too slow is still a wrong answer.</p><p>I wouldn't trade the experience, though. The pressure, the discussions between problems, and the balloons that go up after every accepted submission made the whole day incredibly exciting.</p><p>We left motivated, and we'll prepare harder for next year.</p></div>
+          <div class="chip-row post-chips"><span class="chip">ECPC 2026</span><span class="chip">Competitive Programming</span><span class="chip">5 solved</span><span class="chip">1 accepted</span><span class="chip">4 TLE</span></div>
+          
+        </article>
+        <article class="card post entry acc-orange" id="builder" data-cats="aws" data-reveal="up">
+          <div class="post-head"><span class="icon-tile" aria-hidden="true">🛠️</span>
+            <div class="post-meta"><span class="tag">AWS &amp; Community</span><span class="sep">·</span><span>1 min read</span></div></div>
+          <h2 class="post-title">Cloud Club is now a Student Builder Group.</h2>
+          <div class="post-body"><p>Our AWS Cloud Club at GIU has been upgraded into an AWS Student Builder Group.</p><p>I have been on the core team since March 2026, as logistics lead, running the events side: venues, speakers, schedules and student outreach. Watching the club step up to a Builder Group is a good moment for everyone who has put work into it.</p></div>
+          <div class="chip-row post-chips"><span class="chip">AWS</span><span class="chip">Student Builder Group</span><span class="chip">GIU</span></div>
+          
+        </article>
+        <article class="card post entry acc-pink" id="doordash" data-cats="projects" data-reveal="up">
+          <div class="post-head"><span class="icon-tile" aria-hidden="true">🚪</span>
+            <div class="post-meta"><span class="tag">Projects</span><span class="sep">·</span><span>1 min read</span></div></div>
+          <h2 class="post-title">DooR DasH is live, and you can play it.</h2>
+          <div class="post-body"><p>A JavaFX game is easy to build and awkward to share if the only way to run it is to open an IDE. So I spent a few weeks turning DooR DasH into something anyone can download and play.</p><p>It is a Monsters Inc. flavoured race game, built from scratch: a 100-cell board, an energy economy, 8 monsters and a 25-card deck, with JUnit-tested game logic under the JavaFX front end. Screams against laughter, and the first to reach Boo's Door with 1000 energy wins.</p><p>It now has its own landing page and a one-click download. There's no installer and no account. Unzip it and run it. Windows will warn that the app is unrecognized, because I haven't bought a code-signing certificate yet. Choose “More info”, then “Run anyway”, and you're playing in about 30 seconds.</p><p>The full source is public as well, if you'd like to see how the board, the card system and the UI scaling work.</p></div>
+          <div class="chip-row post-chips"><span class="chip">Java</span><span class="chip">JavaFX</span><span class="chip">JUnit</span><span class="chip">OOP</span></div>
+          <div class="post-links"><a class="btn btn-sm" href="https://lnkd.in/e_tEkN6S" target="_blank" rel="noopener"><svg class="ico i-download" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Download &amp; play</a><a class="btn btn-sm" href="https://lnkd.in/dsj-BKj9" target="_blank" rel="noopener"><svg class="ico i-github ico-fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg> View the source</a></div>
+        </article>
+        <article class="card post entry acc-cyan" id="internship" data-cats="career" data-reveal="up">
+          <div class="post-head"><span class="icon-tile" aria-hidden="true">🔬</span>
+            <div class="post-meta"><span class="tag">Career</span><span class="sep">·</span><span>1 min read</span></div></div>
+          <h2 class="post-title">I landed my first internship.</h2>
+          <div class="post-body"><p>I'm now a Software Engineering Intern at IVE, the Australian Research Centre for Interactive &amp; Virtual Environments at Adelaide University. It is my first internship, and it is fully remote.</p><p>It's a research internship with a selective intake of roughly 26%, so getting in meant a lot. The project is a browser-based, zero-download land surveying training simulator, where students can practise with a total station without installing anything.</p><p>My part starts with the instrument itself. I model a Leica TS20 total station in Blender as a proper kinematic hierarchy (Tripod → Tribrach → Instrument), then bring it into Unity with C# so rotation and leveling behave like the real instrument. The aim is a simulation that future teams can extend without touching the core system.</p><p>I work with researchers and postgrads through version control and review cycles, and I present progress to the team at each milestone.</p></div>
+          <div class="chip-row post-chips"><span class="chip">IVE</span><span class="chip">Adelaide University</span><span class="chip">Research Internship</span><span class="chip">Unity</span><span class="chip">C#</span><span class="chip">Blender</span></div>
+          
+        </article>
+        <article class="card post entry acc-violet" id="portfolio" data-cats="projects" data-reveal="up">
+          <div class="post-head"><span class="icon-tile" aria-hidden="true">🖥️</span>
+            <div class="post-meta"><span class="tag">Projects</span><span class="sep">·</span><span>1 min read</span></div></div>
+          <h2 class="post-title">I finally built my portfolio.</h2>
+          <div class="post-body"><p>I had wanted my own portfolio site for a long time. A couple of weeks of focused work later, the first version was live.</p><p>Building it taught me more than the code. I had to decide what an engineer should show, what to say about it, and what the person reading it actually cares about.</p><p>The first version carried StoreHub (a Django e-commerce backend I was still shipping), linear regression written from scratch with under 1e-13 error against scikit-learn, a Java board game of 20+ classes in full MVC, the Python in 60 Seconds series with my LeetCode progress, and a downloadable resume.</p><p>At the time I was a first-year CS student at GIU Cairo, ranked #3 in my class, looking for a backend or software engineering internship for summer 2026.</p></div>
+          <div class="chip-row post-chips"><span class="chip">Portfolio</span><span class="chip">StoreHub</span><span class="chip">Linear Regression</span><span class="chip">Java MVC</span></div>
+          
+        </article>
+        <article class="card post entry acc-cyan" id="careerfair" data-cats="career" data-reveal="up">
+          <div class="post-head"><span class="icon-tile" aria-hidden="true">💼</span>
+            <div class="post-meta"><span class="tag">Career</span><span class="sep">·</span><span>1 min read</span></div></div>
+          <h2 class="post-title">Cairo University Career Fair, 30th edition.</h2>
+          <div class="post-body"><p>Done. The 30th edition of the Cairo University Career Fair is behind me.</p><p>My biggest takeaway is simple: the people who stood out were not always the most qualified in the room. They were the most prepared.</p><p>Now, back to building.</p></div>
+          <div class="chip-row post-chips"><span class="chip">Career Fair</span><span class="chip">Preparation</span></div>
+          
+        </article>
+        <article class="card post entry acc-amber" id="badge" data-cats="aws" data-reveal="up">
+          <div class="post-head"><span class="icon-tile" aria-hidden="true">🏅</span>
+            <div class="post-meta"><span class="tag">AWS &amp; Community</span><span class="sep">·</span><span>1 min read</span></div></div>
+          <h2 class="post-title">A badge for building the community.</h2>
+          <div class="post-body"><p>AWS recognized me with a Leadership &amp; Community Building badge for my work on the AWS Cloud Club core team at GIU.</p><p>I don't think leadership is something a title gives you. It shows up in what the team ships, who it pulls in, and whether people stay. That is the part I care about, and it is the part this badge points at.</p><p>The club is only getting started.</p></div>
+          <div class="chip-row post-chips"><span class="chip">AWS Cloud Club</span><span class="chip">Leadership</span><span class="chip">GIU</span></div>
+          
+        </article>
+        <article class="card post entry acc-violet" id="giu" data-cats="career" data-reveal="up">
+          <div class="post-head"><span class="icon-tile" aria-hidden="true">🎓</span>
+            <div class="post-meta"><span class="tag">Career</span><span class="sep">·</span><span>1 min read</span></div></div>
+          <h2 class="post-title">Where it started: my first step at GIU.</h2>
+          <div class="post-body"><p>I started my university journey at the German International University (GIU) in Cairo, studying Informatics and Computer Science.</p><p>I'm now ranked 3rd in a class of 500+, but that's not why this post exists. It's the starting point. Everything else on this blog, from the contests and the cloud community to the projects and the internship, is what followed.</p></div>
+          <div class="chip-row post-chips"><span class="chip">GIU</span><span class="chip">Informatics &amp; Computer Science</span><span class="chip">University</span></div>
+          
+        </article>
+        <p class="empty">Nothing in this category yet.</p>
       </div>
-      <p class="blog-foot">New posts land every couple of days while I reclaim the codebase. Follow along on LinkedIn.</p>
+      <p class="blog-foot">More gets added as I do more. The short daily posts live on <a class="post-inline-link" href="https://www.linkedin.com/in/omar-shaker-elbana" target="_blank" rel="noopener">LinkedIn</a>.</p>
     </div>
   </section>
 </main>

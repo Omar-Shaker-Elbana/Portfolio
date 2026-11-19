@@ -1,0 +1,168 @@
+diff --git a/assets/css/style.css b/assets/css/style.css
+index 63b6761..74fb8c5 100644
+--- a/assets/css/style.css
++++ b/assets/css/style.css
+@@ -237,7 +237,7 @@ strong { color: var(--text); font-weight: 600; }
+   transition: max-width 0.6s var(--ease), background 0.4s, border-color 0.4s, box-shadow 0.4s;
+ }
+ .site-header.is-scrolled .nav-shell {
+-  max-width: 1120px;
++  max-width: 1180px;
+   background: var(--glass);
+   border-color: var(--line);
+   box-shadow: var(--shadow);
+@@ -252,8 +252,8 @@ strong { color: var(--text); font-weight: 600; }
+ .nav { position: relative; display: none; }
+ .nav-links { display: flex; align-items: center; gap: 0.1rem; position: relative; z-index: 1; }
+ .nav-links a {
+-  display: block; padding: 0.55rem 0.85rem; border-radius: 999px;
+-  font-size: 0.875rem; font-weight: 500; color: var(--text-2);
++  display: block; padding: 0.55rem 0.55rem; border-radius: 999px; white-space: nowrap;
++  font-size: 0.85rem; font-weight: 500; color: var(--text-2);
+   transition: color 0.25s;
+ }
+ .nav-links a:hover, .nav-links a.is-active, .nav-links a[aria-current="page"] { color: var(--text); }
+@@ -317,7 +317,7 @@ strong { color: var(--text); font-weight: 600; }
+ .mobile-foot { width: min(560px, 100%); margin: 1.75rem auto 0; display: flex; gap: 0.6rem; flex-wrap: wrap; }
+ 
+ @media (min-width: 640px) { .nav-actions .nav-cta { display: inline-flex; } }
+-@media (min-width: 1180px) {
++@media (min-width: 1240px) {
+   .nav { display: block; }
+   .menu-btn { display: none; }
+ }
+@@ -1091,3 +1091,13 @@ dialog::backdrop { background: rgb(4 3 12 / 0.78); -webkit-backdrop-filter: blur
+ .funfact-tag { font: 500 0.72rem/1.4 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--acc-ink); }
+ .funfact-text { margin: 0.4rem 0 1rem; font-size: clamp(1.05rem, 2.6vw, 1.3rem); line-height: 1.5; color: var(--text); }
+ @media (min-width: 900px) { .extras { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: stretch; } }
++
++/* ───────── Volunteering ───────── */
++.vol-grid { display: grid; gap: 1.25rem; }
++.vol { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
++.vol-id { display: flex; align-items: center; gap: 1rem; min-width: 0; }
++.vol-org { font: 500 0.7rem/1.4 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--acc-ink); overflow-wrap: anywhere; }
++.vol-role { font-size: clamp(1.25rem, 3vw, 1.55rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; overflow-wrap: anywhere; }
++.vol-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
++.vol-desc { color: var(--text-2); font-size: 0.97rem; }
++@media (min-width: 720px) { .vol-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+diff --git a/assets/js/main.js b/assets/js/main.js
+index 84dd68a..c2bcebe 100644
+--- a/assets/js/main.js
++++ b/assets/js/main.js
+@@ -185,7 +185,7 @@
+     menuBtn.addEventListener("click", () => setMenu(!menu.classList.contains("is-open")));
+     $$("a", menu).forEach((a, i) => { a.style.setProperty("--i", i); a.addEventListener("click", () => setMenu(false)); });
+     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && menu.classList.contains("is-open")) { setMenu(false); menuBtn.focus(); } });
+-    window.matchMedia("(min-width: 1180px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
++    window.matchMedia("(min-width: 1240px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
+   }
+ 
+   /* ───────────── Count-up numbers ───────────── */
+diff --git a/blog.html b/blog.html
+index 6750330..36e2fb4 100644
+--- a/blog.html
++++ b/blog.html
+@@ -120,7 +120,7 @@
+           <div class="post-head"><span class="icon-tile" aria-hidden="true">🛠️</span>
+             <div class="post-meta"><span class="tag">AWS &amp; Community</span><span class="sep">·</span><span>1 min read</span></div></div>
+           <h2 class="post-title">Cloud Club is now a Student Builder Group.</h2>
+-          <div class="post-body"><p>Our AWS Cloud Club at GIU has been upgraded into an AWS Student Builder Group.</p><p>I have been on the core team since November 2025, as logistics lead, running the events side: venues, speakers, schedules and student outreach. Watching the club step up to a Builder Group is a good moment for everyone who has put work into it.</p></div>
++          <div class="post-body"><p>Our AWS Cloud Club at GIU has been upgraded into an AWS Student Builder Group.</p><p>I have been on the core team since March 2026, as logistics lead, running the events side: venues, speakers, schedules and student outreach. Watching the club step up to a Builder Group is a good moment for everyone who has put work into it.</p></div>
+           <div class="chip-row post-chips"><span class="chip">AWS</span><span class="chip">Student Builder Group</span><span class="chip">GIU</span></div>
+           
+         </article>
+diff --git a/index.html b/index.html
+index 2e19c25..cd3208a 100644
+--- a/index.html
++++ b/index.html
+@@ -66,6 +66,7 @@
+       <ul class="nav-links">
+         <li><a href="#about">About</a></li>
+         <li><a href="#experience">Experience</a></li>
++        <li><a href="#volunteering">Volunteering</a></li>
+         <li><a href="#projects">Projects</a></li>
+         <li><a href="#competitions">Competitions</a></li>
+         <li><a href="#blog">Blog</a></li>
+@@ -90,15 +91,16 @@
+       <a href="#about" style="--i:0"><small>01</small>About</a>
+       <a href="#now" style="--i:1"><small>02</small>Now</a>
+       <a href="#experience" style="--i:2"><small>03</small>Experience</a>
+-      <a href="#projects" style="--i:3"><small>04</small>Projects</a>
+-      <a href="#competitions" style="--i:4"><small>05</small>Competitions</a>
+-      <a href="#blog" style="--i:5"><small>06</small>Blog</a>
+-      <a href="#skills" style="--i:6"><small>07</small>Skills</a>
+-      <a href="#education" style="--i:7"><small>08</small>Education</a>
+-      <a href="#writing" style="--i:8"><small>09</small>Writing</a>
+-      <a href="#credentials" style="--i:9"><small>10</small>Credentials</a>
+-      <a href="#resume" style="--i:10"><small>11</small>Resume</a>
+-      <a href="#contact" style="--i:11"><small>12</small>Contact</a>
++      <a href="#volunteering" style="--i:3"><small>04</small>Volunteering</a>
++      <a href="#projects" style="--i:4"><small>05</small>Projects</a>
++      <a href="#competitions" style="--i:5"><small>06</small>Competitions</a>
++      <a href="#blog" style="--i:6"><small>07</small>Blog</a>
++      <a href="#skills" style="--i:7"><small>08</small>Skills</a>
++      <a href="#education" style="--i:8"><small>09</small>Education</a>
++      <a href="#writing" style="--i:9"><small>10</small>Writing</a>
++      <a href="#credentials" style="--i:10"><small>11</small>Credentials</a>
++      <a href="#resume" style="--i:11"><small>12</small>Resume</a>
++      <a href="#contact" style="--i:12"><small>13</small>Contact</a>
+   </nav>
+   <div class="mobile-foot">
+     <a class="icon-btn" href="https://github.com/Omar-Shaker-Elbana" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ico i-github ico-fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg></a>
+@@ -261,7 +263,7 @@
+         </li>
+         <li class="tl-item acc-amber" data-reveal="up">
+           <span class="tl-dot" aria-hidden="true"></span>
+-          <p class="tl-date">Nov 2025 — Present</p>
++          <p class="tl-date">Mar 2026 — Present</p>
+           <article class="card tl-card">
+             <h3 class="tl-title">Logistics Lead &amp; Core Team Member</h3>
+             <p class="tl-org">AWS Cloud Club · German International University</p>
+@@ -299,6 +301,47 @@
+     </div>
+   </section>
+ 
++  <!-- ═════════ VOLUNTEERING ═════════ -->
++  <section class="section acc-pink" id="volunteering" aria-labelledby="vol-title">
++    <div class="container">
++      <div class="section-head">
++        <div data-reveal="up"><span class="eyebrow">Volunteering</span></div>
++        <h2 class="section-title" id="vol-title" data-split>Giving back.</h2>
++        <p class="section-sub" data-reveal="up" style="--i:1">Community work beyond the classroom: building a student cloud community, mentoring newcomers, and speaking to the next cohort.</p>
++      </div>
++      <div class="vol-grid">
++        <article class="card vol acc-amber" data-reveal="up" style="--i:0">
++          <div class="vol-top">
++            <div class="vol-id"><span class="icon-tile" aria-hidden="true">☁️</span><div><p class="vol-org">AWS Cloud Club · German International University</p><h3 class="vol-role">Logistics Lead</h3></div></div>
++          </div>
++          <div class="vol-meta"><span class="chip chip-accent">Mar 2026 — Present</span><span class="chip">Science &amp; Technology</span><span class="status is-done"><span class="dot"></span>Ongoing</span></div>
++          <p class="vol-desc">Core team member. I run the logistics behind the club's sessions, workshops, and events: venue, speakers, scheduling, and student outreach.</p>
++        </article>
++        <article class="card vol acc-blue" data-reveal="up" style="--i:1">
++          <div class="vol-top">
++            <div class="vol-id"><span class="icon-tile" aria-hidden="true">🧭</span><div><p class="vol-org">German International University · GIU</p><h3 class="vol-role">Peer Mentor</h3></div></div>
++          </div>
++          <div class="vol-meta"><span class="chip chip-accent">Oct 2026 — Present</span><span class="chip">Social Services</span><span class="status is-done"><span class="dot"></span>Ongoing</span></div>
++          <p class="vol-desc">Guiding university students throughout the academic year to help them perform at their best and unlock their potential.</p>
++        </article>
++        <article class="card vol acc-lime" data-reveal="up" style="--i:2">
++          <div class="vol-top">
++            <div class="vol-id"><span class="icon-tile" aria-hidden="true">🎤</span><div><p class="vol-org">German International University · GIU</p><h3 class="vol-role">Speaker</h3></div></div>
++          </div>
++          <div class="vol-meta"><span class="chip chip-accent">Oct 2026</span><span class="chip">Education</span></div>
++          <p class="vol-desc">Speaker at “Meet your Peers”, welcoming newcomers and guiding them into their journey at university.</p>
++        </article>
++        <article class="card vol acc-pink" data-reveal="up" style="--i:3">
++          <div class="vol-top">
++            <div class="vol-id"><span class="icon-tile" aria-hidden="true">🏆</span><div><p class="vol-org">The German University in Cairo</p><h3 class="vol-role">Student Representative Speaker</h3></div></div>
++          </div>
++          <div class="vol-meta"><span class="chip chip-accent">Sep 2026</span><span class="chip">Education</span></div>
++          <p class="vol-desc">Motivational speaker at the welcoming event for Excellence Scholarship Award recipients.</p>
++        </article>
++      </div>
++    </div>
++  </section>
++
+   <!-- ═════════ PROJECTS ═════════ -->
+   <section class="section acc-pink" id="projects" aria-labelledby="proj-title">
+     <div class="container">

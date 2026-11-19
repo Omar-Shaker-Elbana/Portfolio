@@ -1,0 +1,16 @@
+diff --git a/assets/css/style.css b/assets/css/style.css
+index 74fb8c5..a028ddc 100644
+--- a/assets/css/style.css
++++ b/assets/css/style.css
+@@ -1090,7 +1090,10 @@ dialog::backdrop { background: rgb(4 3 12 / 0.78); -webkit-backdrop-filter: blur
+ .funfact-flag { flex: none; font-size: clamp(2.4rem, 8vw, 3.4rem); line-height: 1; }
+ .funfact-tag { font: 500 0.72rem/1.4 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--acc-ink); }
+ .funfact-text { margin: 0.4rem 0 1rem; font-size: clamp(1.05rem, 2.6vw, 1.3rem); line-height: 1.5; color: var(--text); }
+-@media (min-width: 900px) { .extras { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: stretch; } }
++@media (min-width: 900px) {
++  .lang-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; }
++  .lang-list li:nth-last-child(2) { border-bottom: 0; padding-bottom: 0; }
++}
+ 
+ /* ───────── Volunteering ───────── */
+ .vol-grid { display: grid; gap: 1.25rem; }

@@ -1,0 +1,61 @@
+diff --git a/blog.html b/blog.html
+index 27d1bcd..63ff6cd 100644
+--- a/blog.html
++++ b/blog.html
+@@ -80,13 +80,13 @@
+   <section class="section" style="padding-top:clamp(1rem,3vw,2rem)" aria-label="Posts">
+     <div class="blog-wrap">
+       <div class="filter-bar" data-reveal="up">
+-        <div class="filters" role="group" aria-label="Filter posts by category"><button class="filter" type="button" data-filter="all" aria-pressed="true">All</button><button class="filter" type="button" data-filter="aws" aria-pressed="false">AWS &amp; Community</button><button class="filter" type="button" data-filter="projects" aria-pressed="false">Projects</button><button class="filter" type="button" data-filter="competitions" aria-pressed="false">Competitions</button><button class="filter" type="button" data-filter="stage" aria-pressed="false">Events &amp; Stage</button></div>
+-        <p class="result-count" aria-live="polite">Showing 8 of 8</p>
++        <div class="filters" role="group" aria-label="Filter posts by category"><button class="filter" type="button" data-filter="all" aria-pressed="true">All</button><button class="filter" type="button" data-filter="aws" aria-pressed="false">AWS &amp; Community</button><button class="filter" type="button" data-filter="projects" aria-pressed="false">Projects</button><button class="filter" type="button" data-filter="competitions" aria-pressed="false">Competitions</button><button class="filter" type="button" data-filter="career" aria-pressed="false">Career</button><button class="filter" type="button" data-filter="stage" aria-pressed="false">Talks</button></div>
++        <p class="result-count" aria-live="polite">Showing 9 of 9</p>
+       </div>
+       <div class="blog-list">
+         <article class="card post entry acc-pink" id="speaking" data-cats="stage" data-reveal="up">
+           <div class="post-head"><span class="icon-tile" aria-hidden="true">🎤</span>
+-            <div class="post-meta"><span class="tag">Events &amp; Stage</span><span class="sep">·</span><span>1 min read</span></div></div>
++            <div class="post-meta"><span class="tag">Talks</span><span class="sep">·</span><span>1 min read</span></div></div>
+           <h2 class="post-title">On stage for the top students of Egypt.</h2>
+           <div class="post-body"><p>Talking on stage is one of my favourite things to do, especially when the topic is something I lived through: my first year at university, and the lessons that might save someone else a few mistakes.</p><p>I got that chance at the welcome ceremony for the top governorate graduates of the 2025/2026 Thanaweya Amma. The German University in Cairo organised the ceremony and GIU hosted it. I talked about university life, the mistakes I made in my first year, and the people who changed the way I think.</p><p>It was meaningful because learning a lesson yourself is one thing, and handing it to someone who can use it is another. The best part was meeting students who were driven and clearly had a lot of potential.</p></div>
+           <div class="chip-row post-chips"><span class="chip">Public Speaking</span><span class="chip">GIU</span><span class="chip">Mentoring</span></div>
+@@ -124,6 +124,14 @@
+           <div class="chip-row post-chips"><span class="chip">Java</span><span class="chip">JavaFX</span><span class="chip">JUnit</span><span class="chip">OOP</span></div>
+           <div class="post-links"><a class="btn btn-sm" href="https://lnkd.in/e_tEkN6S" target="_blank" rel="noopener"><svg class="ico i-download" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Download &amp; play</a><a class="btn btn-sm" href="https://lnkd.in/dsj-BKj9" target="_blank" rel="noopener"><svg class="ico i-github ico-fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg> View the source</a></div>
+         </article>
++        <article class="card post entry acc-cyan" id="internship" data-cats="career" data-reveal="up">
++          <div class="post-head"><span class="icon-tile" aria-hidden="true">🔬</span>
++            <div class="post-meta"><span class="tag">Career</span><span class="sep">·</span><span>1 min read</span></div></div>
++          <h2 class="post-title">I landed my first internship.</h2>
++          <div class="post-body"><p>I'm now a Software Engineering Intern at IVE, the Australian Research Centre for Interactive &amp; Virtual Environments at Adelaide University. It is my first internship, and it is fully remote.</p><p>It's a research internship with a selective intake of roughly 26%, so getting in meant a lot. The project is a browser-based, zero-download land surveying training simulator, where students can practise with a total station without installing anything.</p><p>My part starts with the instrument itself. I model a Leica TS20 total station in Blender as a proper kinematic hierarchy (Tripod → Tribrach → Instrument), then bring it into Unity with C# so rotation and leveling behave like the real instrument. The aim is a simulation that future teams can extend without touching the core system.</p><p>I work with researchers and postgrads through version control and review cycles, and I present progress to the team at each milestone.</p></div>
++          <div class="chip-row post-chips"><span class="chip">IVE</span><span class="chip">Adelaide University</span><span class="chip">Research Internship</span><span class="chip">Unity</span><span class="chip">C#</span><span class="chip">Blender</span></div>
++          
++        </article>
+         <article class="card post entry acc-violet" id="portfolio" data-cats="projects" data-reveal="up">
+           <div class="post-head"><span class="icon-tile" aria-hidden="true">🖥️</span>
+             <div class="post-meta"><span class="tag">Projects</span><span class="sep">·</span><span>1 min read</span></div></div>
+@@ -132,9 +140,9 @@
+           <div class="chip-row post-chips"><span class="chip">Portfolio</span><span class="chip">StoreHub</span><span class="chip">Linear Regression</span><span class="chip">Java MVC</span></div>
+           
+         </article>
+-        <article class="card post entry acc-cyan" id="careerfair" data-cats="stage" data-reveal="up">
++        <article class="card post entry acc-cyan" id="careerfair" data-cats="career" data-reveal="up">
+           <div class="post-head"><span class="icon-tile" aria-hidden="true">💼</span>
+-            <div class="post-meta"><span class="tag">Events &amp; Stage</span><span class="sep">·</span><span>1 min read</span></div></div>
++            <div class="post-meta"><span class="tag">Career</span><span class="sep">·</span><span>1 min read</span></div></div>
+           <h2 class="post-title">Cairo University Career Fair, 30th edition.</h2>
+           <div class="post-body"><p>Done. The 30th edition of the Cairo University Career Fair is behind me.</p><p>My biggest takeaway is simple: the people who stood out were not always the most qualified in the room. They were the most prepared.</p><p>Now, back to building.</p></div>
+           <div class="chip-row post-chips"><span class="chip">Career Fair</span><span class="chip">Preparation</span></div>
+diff --git a/index.html b/index.html
+index 3503848..87b1002 100644
+--- a/index.html
++++ b/index.html
+@@ -402,7 +402,7 @@
+       <div class="blog-mini-grid">
+         <a class="card blog-mini acc-pink" href="blog.html#speaking" data-reveal="up" style="--i:0">
+           <span class="icon-tile" aria-hidden="true">🎤</span>
+-          <p class="blog-mini-tag">Events &amp; Stage</p>
++          <p class="blog-mini-tag">Talks</p>
+           <h3>On stage for the top students of Egypt.</h3>
+           <p>I spoke at the welcome ceremony for Egypt's top governorate graduates about my first year at university.</p>
+           <span class="blog-mini-go">Read the story <svg class="ico i-arrow-right" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></span>

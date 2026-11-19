@@ -1,0 +1,125 @@
+diff --git a/assets/css/style.css b/assets/css/style.css
+index 9b890cd..77ac0b1 100644
+--- a/assets/css/style.css
++++ b/assets/css/style.css
+@@ -317,7 +317,7 @@ strong { color: var(--text); font-weight: 600; }
+ .mobile-foot { width: min(560px, 100%); margin: 1.75rem auto 0; display: flex; gap: 0.6rem; flex-wrap: wrap; }
+ 
+ @media (min-width: 640px) { .nav-actions .nav-cta { display: inline-flex; } }
+-@media (min-width: 1100px) {
++@media (min-width: 1180px) {
+   .nav { display: block; }
+   .menu-btn { display: none; }
+ }
+@@ -796,6 +796,23 @@ main, footer, section { position: relative; z-index: 1; }
+ .achievement .ach-meta { grid-column: 1 / -1; padding-top: 1rem; border-top: 1px dashed var(--line-2); display: flex; align-items: baseline; gap: 0.9rem; }
+ .ach-meta b { font: 800 2.2rem/1 var(--font-display); letter-spacing: -0.04em; color: var(--acc-ink); }
+ .ach-meta small { font: 500 0.72rem/1.4 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-3); }
++/* ───────── Competitions ───────── */
++.comp-grid { display: grid; gap: 1.25rem; }
++.comp { display: flex; flex-direction: column; gap: 1.1rem; min-width: 0; }
++.comp-top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0.9rem; }
++.comp-id { display: flex; align-items: center; gap: 1rem; min-width: 0; }
++.comp-org { font: 500 0.72rem/1.4 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--acc-ink); }
++.comp-name { font-size: clamp(1.35rem, 3vw, 1.8rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; overflow-wrap: anywhere; }
++.comp-desc { font-size: 0.98rem; color: var(--text-2); }
++.comp-metrics { margin-top: auto; grid-template-columns: repeat(3, minmax(0, 1fr)); }
++.comp-metrics .metric { padding: 0.9rem 0.5rem; }
++.comp-metrics .metric-val { font-size: clamp(1.15rem, 3.4vw, 1.6rem); }
++.comp-metrics .metric-val.sm { font-size: clamp(0.95rem, 2.8vw, 1.15rem); padding-block: 0.25rem; }
++.comp-metrics .metric-label { font-size: 0.6rem; letter-spacing: 0.06em; }
++.comp-soon { align-items: flex-start; justify-content: center; border-style: dashed; background: transparent; }
++@media (min-width: 760px) { .comp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .comp-soon { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 1.2rem; } .comp-soon .comp-name { flex: none; } }
++@media (min-width: 1180px) { .comp-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .comp-soon { grid-column: auto; flex-direction: column; align-items: flex-start; justify-content: center; } }
++
+ .cert-grid { display: grid; gap: 1.25rem; }
+ .cert { display: flex; gap: 1.1rem; align-items: flex-start; }
+ .cert h3 { font-size: 1.1rem; font-weight: 700; line-height: 1.25; }
+diff --git a/assets/js/main.js b/assets/js/main.js
+index 8bbc451..84dd68a 100644
+--- a/assets/js/main.js
++++ b/assets/js/main.js
+@@ -185,7 +185,7 @@
+     menuBtn.addEventListener("click", () => setMenu(!menu.classList.contains("is-open")));
+     $$("a", menu).forEach((a, i) => { a.style.setProperty("--i", i); a.addEventListener("click", () => setMenu(false)); });
+     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && menu.classList.contains("is-open")) { setMenu(false); menuBtn.focus(); } });
+-    window.matchMedia("(min-width: 1100px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
++    window.matchMedia("(min-width: 1180px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
+   }
+ 
+   /* ───────────── Count-up numbers ───────────── */
+diff --git a/index.html b/index.html
+index a326d75..1f9b19a 100644
+--- a/index.html
++++ b/index.html
+@@ -67,6 +67,7 @@
+         <li><a href="#about">About</a></li>
+         <li><a href="#experience">Experience</a></li>
+         <li><a href="#projects">Projects</a></li>
++        <li><a href="#competitions">Competitions</a></li>
+         <li><a href="#skills">Skills</a></li>
+         <li><a href="#education">Education</a></li>
+         <li><a href="#writing">Writing</a></li>
+@@ -89,12 +90,13 @@
+       <a href="#now" style="--i:1"><small>02</small>Now</a>
+       <a href="#experience" style="--i:2"><small>03</small>Experience</a>
+       <a href="#projects" style="--i:3"><small>04</small>Projects</a>
+-      <a href="#skills" style="--i:4"><small>05</small>Skills</a>
+-      <a href="#education" style="--i:5"><small>06</small>Education</a>
+-      <a href="#writing" style="--i:6"><small>07</small>Writing</a>
+-      <a href="#credentials" style="--i:7"><small>08</small>Credentials</a>
+-      <a href="#resume" style="--i:8"><small>09</small>Resume</a>
+-      <a href="#contact" style="--i:9"><small>10</small>Contact</a>
++      <a href="#competitions" style="--i:4"><small>05</small>Competitions</a>
++      <a href="#skills" style="--i:5"><small>06</small>Skills</a>
++      <a href="#education" style="--i:6"><small>07</small>Education</a>
++      <a href="#writing" style="--i:7"><small>08</small>Writing</a>
++      <a href="#credentials" style="--i:8"><small>09</small>Credentials</a>
++      <a href="#resume" style="--i:9"><small>10</small>Resume</a>
++      <a href="#contact" style="--i:10"><small>11</small>Contact</a>
+   </nav>
+   <div class="mobile-foot">
+     <a class="icon-btn" href="https://github.com/Omar-Shaker-Elbana" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ico i-github ico-fill" aria-hidden="true" focusable="false"><use href="#i-github"/></svg></a>
+@@ -351,6 +353,42 @@
+     </div>
+   </section>
+ 
++  <!-- ═════════ COMPETITIONS ═════════ -->
++  <section class="section acc-orange" id="competitions" aria-labelledby="comp-title">
++    <div class="container">
++      <div class="section-head">
++        <div data-reveal="up"><span class="eyebrow">Competitions &amp; contests</span></div>
++        <h2 class="section-title" id="comp-title" data-split>Where I compete.</h2>
++        <p class="section-sub" data-reveal="up" style="--i:1">Contests are where fundamentals get tested against the clock — the same discipline I train every day, put under real pressure.</p>
++      </div>
++      <div class="comp-grid">
++        <article class="card comp acc-orange" data-reveal="up" style="--i:0">
++          <div class="comp-top">
++            <div class="comp-id"><span class="icon-tile" aria-hidden="true">💻</span><div><p class="comp-org">Egyptian Collegiate Programming Contest</p><h3 class="comp-name">ECPC 2026</h3></div></div>
++            <span class="status"><span class="dot"></span>2026 Edition</span>
++          </div>
++          <p class="comp-desc">Egypt's national collegiate programming contest — teams race the clock to solve algorithmic problems under pressure. The place where daily DSA practice actually gets tested.</p>
++          <ul class="tl-list comp-points"><li>Team-based algorithmic problem solving against a live scoreboard</li><li>Graphs, dynamic programming, and data structures — the same pattern sets I drill on LeetCode</li><li>Speed, accuracy, and clear communication across the whole team</li></ul>
++          <div class="metrics comp-metrics"><div class="metric"><div class="metric-val">2026</div><div class="metric-label">Edition</div></div><div class="metric"><div class="metric-val">Team</div><div class="metric-label">Format</div></div><div class="metric"><div class="metric-val sm">National</div><div class="metric-label">Scope</div></div></div>
++        </article>
++        <article class="card comp acc-blue" data-reveal="up" style="--i:1">
++          <div class="comp-top">
++            <div class="comp-id"><span class="icon-tile" aria-hidden="true">🚀</span><div><p class="comp-org">NASA International Space Apps Challenge</p><h3 class="comp-name">NASA Space Apps 2026</h3></div></div>
++            <span class="status"><span class="dot"></span>Nov 14–15</span>
++          </div>
++          <p class="comp-desc">NASA's global hackathon — two days to turn real space and Earth-science data into a working solution. Challenges written by NASA and its space agency partners, built end to end.</p>
++          <ul class="tl-list comp-points"><li>Challenges and open datasets provided by NASA and partner space agencies</li><li>Two days to scope, build, and present a working solution as a team</li><li>Part of a worldwide event running across hundreds of locations</li></ul>
++          <div class="metrics comp-metrics"><div class="metric"><div class="metric-val">2026</div><div class="metric-label">Edition</div></div><div class="metric"><div class="metric-val">2</div><div class="metric-label">Day Event</div></div><div class="metric"><div class="metric-val">Global</div><div class="metric-label">Scope</div></div></div>
++        </article>
++        <article class="card comp comp-soon acc-violet" data-reveal="up" style="--i:2">
++          <span class="icon-tile" aria-hidden="true">＋</span>
++          <h3 class="comp-name">More on the way.</h3>
++          <p class="comp-desc">New contests, hackathons, and results get added here as I take part in them.</p>
++        </article>
++      </div>
++    </div>
++  </section>
++
+   <!-- ═════════ SKILLS ═════════ -->
+   <section class="section acc-violet" id="skills" aria-labelledby="skills-title">
+     <div class="container">

@@ -185,7 +185,7 @@
     menuBtn.addEventListener("click", () => setMenu(!menu.classList.contains("is-open")));
     $$("a", menu).forEach((a, i) => { a.style.setProperty("--i", i); a.addEventListener("click", () => setMenu(false)); });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && menu.classList.contains("is-open")) { setMenu(false); menuBtn.focus(); } });
-    window.matchMedia("(min-width: 1100px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
+    window.matchMedia("(min-width: 1240px)").addEventListener("change", (e) => { if (e.matches) setMenu(false); });
   }
 
   /* ───────────── Count-up numbers ───────────── */

@@ -1,0 +1,79 @@
+diff --git a/assets/css/style.css b/assets/css/style.css
+index f850592..e438569 100644
+--- a/assets/css/style.css
++++ b/assets/css/style.css
+@@ -844,7 +844,11 @@ main, footer, section { position: relative; z-index: 1; }
+ .resume-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem clamp(1.1rem, 3vw, 1.75rem); border-bottom: 1px solid var(--line); background: var(--surface); }
+ .resume-bar b { font: 600 0.95rem var(--font-display); color: var(--text); display: flex; align-items: center; gap: 0.6rem; }
+ .resume-bar b .ico { width: 18px; height: 18px; color: var(--acc-ink); }
+-.resume-bar div { display: flex; flex-wrap: wrap; gap: 0.6rem; }
++.resume-bar .resume-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
++.resume-title { display: grid; gap: 0.25rem; min-width: 0; }
++.resume-tag { font: 500 0.7rem/1.3 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--acc-ink); overflow-wrap: anywhere; }
++.resume-grid { display: grid; gap: 1.5rem; }
++.resume-grid > .resume { min-width: 0; }
+ .resume-frame { display: none; background: var(--bg-3); }
+ .resume-frame iframe { width: 100%; height: min(82vh, 820px); display: block; background: #fff; }
+ .resume-fallback { padding: clamp(2rem, 6vw, 3.5rem) 1.5rem; text-align: center; display: grid; justify-items: center; gap: 1rem; }
+@@ -854,6 +858,7 @@ main, footer, section { position: relative; z-index: 1; }
+ .resume-fallback .doc i:nth-child(4) { width: 80%; }
+ .resume-fallback .doc i:nth-child(6) { width: 45%; }
+ @media (min-width: 900px) and (hover: hover) and (pointer: fine) { .resume-frame { display: block; } .resume-fallback { display: none; } }
++@media (min-width: 1200px) { .resume-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+ 
+ /* ─────────────── CONTACT ─────────────── */
+ .contact-panel {
+diff --git a/index.html b/index.html
+index 87b1002..dfe0f72 100644
+--- a/index.html
++++ b/index.html
+@@ -596,21 +596,37 @@
+     <div class="container">
+       <div class="section-head">
+         <div data-reveal="up"><span class="eyebrow">Resume</span></div>
+-        <h2 class="section-title" id="resume-title" data-split>My CV.</h2>
+-        <p class="section-sub" data-reveal="up" style="--i:1">View inline or download a copy.</p>
++        <h2 class="section-title" id="resume-title" data-split>My CVs.</h2>
++        <p class="section-sub" data-reveal="up" style="--i:1">Two versions, each tailored to a different path: software &amp; backend engineering, and data. View inline or download a copy.</p>
+       </div>
+-      <div class="card resume" data-reveal="up">
+-        <div class="resume-bar">
+-          <b><svg class="ico i-file" aria-hidden="true" focusable="false"><use href="#i-file"/></svg> Omar_Shaker_Resume.pdf</b>
+-          <div>
+-            <a class="btn btn-sm" href="resume.pdf" target="_blank" rel="noopener"><svg class="ico i-arrow-up-right i-up-right" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg> Open in new tab</a>
+-            <a class="btn btn-primary btn-sm" href="resume.pdf" download="Omar_Shaker_Resume.pdf"><svg class="ico i-download i-down" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Download PDF</a>
++      <div class="resume-grid">
++        <div class="card resume acc-cyan" data-reveal="up">
++          <div class="resume-bar">
++            <div class="resume-title"><span class="resume-tag">Software / Backend Engineering</span><b><svg class="ico i-file" aria-hidden="true" focusable="false"><use href="#i-file"/></svg> SWE_CV.pdf</b></div>
++            <div class="resume-actions">
++              <a class="btn btn-sm" href="SWE_CV.pdf" target="_blank" rel="noopener"><svg class="ico i-arrow-up-right i-up-right" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg> Open in new tab</a>
++              <a class="btn btn-primary btn-sm" href="SWE_CV.pdf" download="Omar_Shaker_SWE_CV.pdf"><svg class="ico i-download i-down" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Download PDF</a>
++            </div>
++          </div>
++          <div class="resume-frame"><iframe src="SWE_CV.pdf#view=FitH" title="Omar Shaker Software Engineering CV" loading="lazy"></iframe></div>
++          <div class="resume-fallback">
++            <div class="doc" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
++            <p>The inline preview is hidden on small and touch screens. Open or download the PDF instead.</p>
+           </div>
+         </div>
+-        <div class="resume-frame"><iframe src="resume.pdf#view=FitH" title="Omar Shaker Resume" loading="lazy"></iframe></div>
+-        <div class="resume-fallback">
+-          <div class="doc" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+-          <p>The inline preview is hidden on small and touch screens — open or download the PDF instead.</p>
++        <div class="card resume acc-violet" data-reveal="up" style="--i:1">
++          <div class="resume-bar">
++            <div class="resume-title"><span class="resume-tag">Data Analysis / Data Engineering</span><b><svg class="ico i-file" aria-hidden="true" focusable="false"><use href="#i-file"/></svg> Data_CV.pdf</b></div>
++            <div class="resume-actions">
++              <a class="btn btn-sm" href="Data_CV.pdf" target="_blank" rel="noopener"><svg class="ico i-arrow-up-right i-up-right" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg> Open in new tab</a>
++              <a class="btn btn-primary btn-sm" href="Data_CV.pdf" download="Omar_Shaker_Data_CV.pdf"><svg class="ico i-download i-down" aria-hidden="true" focusable="false"><use href="#i-download"/></svg> Download PDF</a>
++            </div>
++          </div>
++          <div class="resume-frame"><iframe src="Data_CV.pdf#view=FitH" title="Omar Shaker Data Engineering CV" loading="lazy"></iframe></div>
++          <div class="resume-fallback">
++            <div class="doc" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
++            <p>The inline preview is hidden on small and touch screens. Open or download the PDF instead.</p>
++          </div>
+         </div>
+       </div>
+     </div>

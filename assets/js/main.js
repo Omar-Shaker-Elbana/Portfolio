@@ -33,7 +33,7 @@
       const next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
       root.classList.add("theme-anim");
       root.setAttribute("data-theme", next);
-      store.set("theme", next);
+      store.set("theme-v2", next);
       syncThemeMeta();
       setTimeout(() => root.classList.remove("theme-anim"), 600);
     });

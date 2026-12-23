@@ -1,1 +1,25 @@
-blog.html
+# Patch files and merge leftovers
+*.patch
+*.diff
+*.orig
+*.rej
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Secrets
+.env
+.env.*
